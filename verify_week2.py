@@ -82,8 +82,9 @@ def verify():
                 queue.append(nxt)
     assert all(tuple(int(v) for v in MAP[name]) in visited for name in ('key','exit','npc','tablet'))
     results.append('열쇠·출구 조건, 재선택 초기화, 맵의 주요 지점 연결 확인')
-    report = {'scope': '2주차 프로토타입 규칙 및 연습 효과', 'passed': results,
-              'pending': ['정식 함정 피해와 플레이어 체력', '문 퍼즐 해결', '16개 유형의 완성 던전 클리어 플레이', '밸런스 조정']}
+    report = {'scope': '기본 이동과 능력 회귀 검증', 'passed': results,
+              'full_dungeon_check': 'python verify_gameplay.py',
+              'pending': ['사람의 플레이를 통한 난이도·밸런스 조정']}
     (ROOT / 'output/verification.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     for result in results:
         print('PASS', result)
