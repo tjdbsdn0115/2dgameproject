@@ -1,4 +1,4 @@
-"""MBTI Dungeon week-two demo. Run with Python 3 and pico2d."""
+"""MBTI Dungeon. Run with Python 3 and pico2d."""
 import argparse
 import ctypes
 import math
@@ -9,6 +9,8 @@ from pathlib import Path
 from game_model import ABILITIES, MAP, PAIRS, ROOT, Game
 from logo_mode import LogoMode
 from title_mode import TitleMode
+from puzzle_mode import PuzzleMode
+from result_mode import ResultMode
 
 
 def main():
@@ -97,6 +99,8 @@ class View:
         self.npc_guide = p.load_image(str(ROOT / 'assets/sprites/npc_guide.png'))
         self.terrain_atlas = p.load_image(str(ROOT / 'assets/dungeon_terrain.png'))
         self.terrain_cell = self.terrain_atlas.w // 2
+        self.props = p.load_image(str(ROOT / 'assets/dungeon_props.png'))
+        self.prop_cell = self.props.w // 2
         self.cell = self.atlas.w // 4
         self.selected = [None] * 4
         self.selection_elapsed = 0.0
@@ -105,6 +109,9 @@ class View:
         self.mode = 'logo'
         self.logo = LogoMode()
         self.title = TitleMode()
+        self.puzzle = PuzzleMode()
+        self.result_screen = ResultMode()
+        self.records = []
 
     def rect(self, x, y, w, h, color, alpha=255):
         p = self.p
@@ -144,6 +151,8 @@ class View:
             self.title = TitleMode()
         elif mode == 'selection':
             self.selection_elapsed = 0.0
+        elif mode == 'puzzle':
+            self.puzzle = PuzzleMode()
 
     def update(self, dt, dx=0, dy=0):
         if self.mode == 'logo':
@@ -152,6 +161,11 @@ class View:
             self.title.update(self, dt)
         elif self.mode == 'play':
             self.game.update(dt, dx, dy)
+            if self.game.finished:
+                self.records.append(dict(self.game.result))
+                self.change_mode('result')
+        elif self.mode == 'puzzle':
+            self.game.update(dt)
         elif self.mode == 'selection':
             self.selection_elapsed += dt
 
@@ -164,6 +178,10 @@ class View:
             return self.logo.handle_key(self, key)
         if self.mode == 'title':
             return self.title.handle_key(self, key)
+        if self.mode == 'puzzle':
+            return self.puzzle.handle_key(self, key)
+        if self.mode == 'result':
+            return self.result_screen.handle_key(self, key)
         if key == p.SDLK_ESCAPE:
             if self.mode == 'selection':
                 self.change_mode('title')
@@ -177,6 +195,8 @@ class View:
                 self.game.use(key-p.SDLK_1)
             elif key == p.SDLK_SPACE:
                 self.game.interact()
+                if self.game.puzzle_open:
+                    self.change_mode('puzzle')
         elif key == p.SDLK_RETURN:
             self.start()
         return True
@@ -205,12 +225,20 @@ class View:
             self.game = Game(''.join(self.selected))
             self.change_mode('play')
 
+    def retry(self):
+        self.game = Game(self.game.mbti)
+        self.change_mode('play')
+
     def click(self, x, y):
         if self.mode == 'logo':
             self.change_mode('title')
             return True
         if self.mode == 'title':
             return self.title.click(self, x, y)
+        if self.mode == 'puzzle':
+            return self.puzzle.click(self, x, y)
+        if self.mode == 'result':
+            return self.result_screen.click(self, x, y)
         if self.mode != 'selection':
             return True
         self.hover(x, y)
@@ -225,6 +253,8 @@ class View:
         self.hovered_ability = None
         if self.mode == 'title' and not self.title.help_open:
             self.title.hover(x, y)
+        elif self.mode == 'puzzle':
+            self.puzzle.hover(x, y)
         elif self.mode == 'selection':
             for index, pair in enumerate(PAIRS):
                 for option, letter in enumerate(pair):
@@ -242,8 +272,12 @@ class View:
             self.logo.draw(self)
         elif self.mode == 'title':
             self.title.draw(self)
-        elif self.mode == 'play':
+        elif self.mode in ('play', 'puzzle', 'result'):
             self.draw_dungeon()
+            if self.mode == 'puzzle':
+                self.puzzle.draw(self)
+            elif self.mode == 'result':
+                self.result_screen.draw(self)
         else:
             self.draw_selection()
 
@@ -355,24 +389,39 @@ class View:
         g = self.game
         self.text('MBTI DUNGEON', 40, 24, 30, font='display')
         self.text(MAP['name'], 40, 73, 18, (94, 225, 218))
+        self.text(g.objective, 405, 75, 18, (224, 203, 159))
         ox, oy, tile = 40, 128, g.tile
         self.draw_dungeon_terrain(ox, oy, tile)
-        for tx, ty in MAP['traps']:
+        for index, (tx, ty) in enumerate(MAP['traps']):
             x, y = ox+tx*tile, oy+ty*tile
-            color = (92, 222, 229) if g.active('J') else ((238, 116, 128) if g.trap_on else (88, 73, 103))
-            self.rect(x-16, y-7, 32, 14, color)
-            if g.active('S') or (g.active('I') and math.hypot(tx*tile-g.x, ty*tile-g.y) < 160):
-                self.text('!', x-5, y-42, 30, (255, 205, 120))
+            state = g.trap_state(index)
+            if state in ('active', 'warning'):
+                self.rect(x-20, y-20, 40, 40,
+                          (210, 69, 77) if state == 'active' else (226, 169, 67), 65)
+            self.prop(0 if state == 'active' else 1, x-24, y-24, 48, 48)
+            if state == 'paused':
+                self.rect(x-17, y-18, 34, 2, (103, 232, 219))
+                self.rect(x-17, y+16, 34, 2, (103, 232, 219))
+            if g.active('S') or (g.active('I') and math.hypot(tx*tile-g.x, ty*tile-g.y) < ABILITIES['I']['range']):
+                color = (239, 140, 138) if state == 'active' else (111, 234, 216)
+                self.text('!', x-4, y-31, 18, color)
+        if 'door' in MAP:
+            door_x, door_y = g.position('door')
+            if not g.door_open:
+                self.prop(2, ox+door_x-26, oy+door_y-38, 52, 62)
+            else:
+                self.rect(ox+door_x-23, oy+door_y-24, 4, 48, (111, 139, 151))
+                self.rect(ox+door_x+19, oy+door_y-24, 4, 48, (111, 139, 151))
         nx, ny = g.position('npc')
         npc_scale = min(48/self.npc_guide.w, 64/self.npc_guide.h)
         self.npc_guide.draw(ox+nx, 800-(oy+ny-8),
                             self.npc_guide.w*npc_scale, self.npc_guide.h*npc_scale)
-        self.text('안내자', ox+nx-26, oy+ny-69, 16)
+        self.text('기록관', ox+nx-26, oy+ny-69, 16)
         self.rect(ox+nx-24, oy+ny+26, 48, 5, (49, 46, 70))
         self.rect(ox+nx-24, oy+ny+26, 48*g.npc_hp/100, 5, (94, 225, 168))
         px, py = g.position('tablet')
-        self.rect(ox+px-16, oy+py-22, 32, 40, (116, 104, 145))
-        self.text('?', ox+px-6, oy+py-21, 24, (240, 197, 114))
+        self.prop(3, ox+px-24, oy+py-32, 48, 52)
+        self.text('석판', ox+px-15, oy+py-60, 16, (240, 197, 114))
         kx, ky = g.position('key')
         if not g.has_key:
             self.sprite(0, 2, ox+kx-22, oy+ky-25, 44, 50)
@@ -382,18 +431,26 @@ class View:
         self.sprite(0, 3, ox+ex-30, oy+ey-45, 60, 72)
         row, col = g.sprite_index()
         recoil = math.sin(g.bump*70)*3 if g.bump else 0
+        self.atlas.opacify(0.45 if g.invulnerable > 0 and int(g.elapsed*12) % 2 else 1.0)
         self.sprite(row, col, ox+g.x-25+recoil, oy+g.y-40, 50, 64, g.facing == 'left')
+        self.atlas.opacify(1.0)
         if g.active('N'):
-            tx, ty = (ex, ey) if g.has_key else (kx, ky)
+            tx, ty = g.objective_position()
             angle = math.atan2(ty-g.y, tx-g.x)
             ax, ay = ox+g.x+math.cos(angle)*50, oy+g.y+math.sin(angle)*50
             self.text('목표', ax-16, ay-15, 18, (240, 197, 114))
             self.p.draw_line(ox+g.x, 800-oy-g.y, ax, 800-ay, 94, 225, 218)
+        prompt = g.interaction_prompt
+        if prompt and self.mode == 'play':
+            self.center_text(prompt, max(180, min(850, ox+g.x)), min(670, oy+g.y+32),
+                             16, (245, 220, 163))
         self.draw_hud()
-        if g.cleared:
-            self.rect(280, 300, 620, 160, (18, 30, 48))
-            self.text('연습 맵 탐색 완료', 350, 325, 42, (94, 225, 218))
-            self.text(f'{g.mbti}   {g.elapsed:.1f}초   R로 재선택', 370, 403, 24)
+
+    def prop(self, index, x, y, width, height):
+        cell = self.prop_cell
+        row, col = divmod(index, 2)
+        self.props.clip_draw(col*cell, self.props.h-(row+1)*cell, cell, cell,
+                             x+width/2, 800-y-height/2, width, height)
 
     def terrain_tile(self, index, x, y, width, height):
         cell = self.terrain_cell
@@ -434,19 +491,27 @@ class View:
     def draw_hud(self):
         g = self.game
         self.text(g.mbti, 1030, 132, 42, (240, 197, 114), font='display')
-        self.text('장착 능력', 1032, 204, 21, font='heading')
+        self.text(f'생명력 {g.hp}/{g.rules["max_hp"]}', 1032, 200, 18)
+        self.rect(1032, 234, 204, 12, (54, 37, 54))
+        self.rect(1032, 234, 204*g.hp/g.rules['max_hp'], 12, (114, 212, 170))
+        self.text('장착 능력  1~4', 1032, 255, 16, (166, 183, 201))
         for i, (letter, a) in enumerate(g.slots):
-            y = 250+i*90
-            self.text(f"{i+1}   {letter} {a['name']}", 1032, y, 24)
+            y = 284+i*73
+            self.text(f"{i+1}   {letter} {a['name']}", 1032, y, 21)
             remaining = g.cooldowns[letter]
             status = f'대기 {remaining:.1f}초' if remaining > 0 else '사용 가능'
             if g.active(letter):
                 status = f'효과 {g.effects[letter]:.1f}초 / {remaining:.1f}초'
-            self.text(status, 1032, y+38, 18, (94, 225, 218))
-        self.text('열쇠 획득' if g.has_key else '열쇠 탐색 중', 1032, 636, 21, (240, 197, 114))
-        self.text(f'{g.elapsed:05.1f}초', 1032, 679, 21)
-        self.text(g.message, 40, 724, 18)
-        self.text('WASD 이동    Space 상호작용    1~4 능력    R 재선택    Esc 종료    F11 전체화면', 40, 767, 16, (158, 170, 197))
+            self.text(status, 1032, y+32, 16, (94, 225, 218))
+        self.text('열쇠 획득' if g.has_key else '열쇠 미획득', 1032, 581, 18, (240, 197, 114))
+        self.text('봉인 해제' if g.door_open else '봉인된 문', 1032, 618, 16)
+        self.text(f'{g.elapsed:05.1f}초', 1032, 653, 21)
+        self.text(f'피격 {g.hits}회 / 피해 {g.damage_taken}', 1032, 694, 16)
+        for index, line in enumerate(self.wrap_text(g.message, 1200)):
+            if index < 2:
+                self.text(line, 40, 715+index*23, 18)
+        self.text('WASD 이동    Space 상호작용    1~4 능력    R 재선택    Esc 종료    F11 전체화면',
+                  40, 773, 16, (158, 170, 197))
 
     def screenshot(self, path):
         from PIL import Image
