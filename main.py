@@ -11,6 +11,7 @@ from logo_mode import LogoMode
 from title_mode import TitleMode
 from puzzle_mode import PuzzleMode
 from result_mode import ResultMode
+from selection_mode import SelectionMode
 
 
 def main():
@@ -104,6 +105,7 @@ class View:
         self.cell = self.atlas.w // 4
         self.selected = [None] * 4
         self.selection_elapsed = 0.0
+        self.selection = SelectionMode()
         self.hovered_ability = None
         self.game = None
         self.mode = 'logo'
@@ -151,6 +153,8 @@ class View:
             self.title = TitleMode()
         elif mode == 'selection':
             self.selection_elapsed = 0.0
+            self.selected = [None]*4
+            self.selection = SelectionMode()
         elif mode == 'puzzle':
             self.puzzle = PuzzleMode()
 
@@ -168,6 +172,7 @@ class View:
             self.game.update(dt)
         elif self.mode == 'selection':
             self.selection_elapsed += dt
+            self.selection.update(dt)
 
     def handle_key(self, key):
         p = self.p
@@ -182,10 +187,9 @@ class View:
             return self.puzzle.handle_key(self, key)
         if self.mode == 'result':
             return self.result_screen.handle_key(self, key)
+        if self.mode == 'selection':
+            return self.selection.handle_key(self, key)
         if key == p.SDLK_ESCAPE:
-            if self.mode == 'selection':
-                self.change_mode('title')
-                return True
             return False
         if self.mode == 'play':
             if key == p.SDLK_r:
@@ -197,8 +201,6 @@ class View:
                 self.game.interact()
                 if self.game.puzzle_open:
                     self.change_mode('puzzle')
-        elif key == p.SDLK_RETURN:
-            self.start()
         return True
 
     def toggle_fullscreen(self):
@@ -221,7 +223,7 @@ class View:
                                        0, 'h' if flip else '', x+w/2, 800-y-h/2, w, h)
 
     def start(self):
-        if self.mode == 'selection' and all(self.selected):
+        if self.mode == 'selection' and self.selection.step == 4 and all(self.selected):
             self.game = Game(''.join(self.selected))
             self.change_mode('play')
 
@@ -241,13 +243,7 @@ class View:
             return self.result_screen.click(self, x, y)
         if self.mode != 'selection':
             return True
-        self.hover(x, y)
-        if self.hovered_ability:
-            index, letter, _, _ = self.hovered_ability
-            self.selected[index] = letter
-        if 938 <= x <= 1210 and 655 <= y <= 724:
-            self.start()
-        return True
+        return self.selection.click(self, x, y)
 
     def hover(self, x, y):
         self.hovered_ability = None
@@ -256,12 +252,7 @@ class View:
         elif self.mode == 'puzzle':
             self.puzzle.hover(x, y)
         elif self.mode == 'selection':
-            for index, pair in enumerate(PAIRS):
-                for option, letter in enumerate(pair):
-                    left, top = 64+index*292, 258+option*150
-                    if left <= x <= left+272 and top <= y <= top+130:
-                        self.hovered_ability = (index, letter, left, top)
-                        return
+            self.selection.hover(self, x, y)
 
     def draw(self):
         # Clear the complete output, including letterbox bars outside the game.
@@ -282,35 +273,7 @@ class View:
             self.draw_selection()
 
     def draw_selection(self):
-        self.title_background.draw(640, 400, 1280, 800)
-        self.rect(0, 0, 1280, 800, (7, 9, 22), 218)
-        self.draw_brand(50, 8, 480, 178)
-        self.text('능력 선택', 568, 67, 42, (4, 10, 18), font='engraved')
-        self.text('능력 선택', 566, 65, 42, (222, 202, 153), font='engraved')
-        count = sum(letter is not None for letter in self.selected)
-        self.text(f'선택한 지표  {count} / 4', 570, 135, 18, (123, 213, 206))
-        self.text('마우스를 올려 능력을 확인하고, 각 지표에서 하나씩 선택하세요.', 68, 192, 21)
-        labels = ('에너지 방향', '정보 수집', '판단 방식', '생활 방식')
-        for index, pair in enumerate(PAIRS):
-            x = 64+index*292
-            self.center_text(labels[index], x+136, 228, 18, (206, 187, 145))
-            for option, letter in enumerate(pair):
-                self.draw_ability_tablet(letter, x, 258+option*150, self.selected[index] == letter)
-        self.rect(68, 565, 1140, 1, (112, 94, 66))
-        mbti = ''.join(letter or '?' for letter in self.selected)
-        self.text(mbti, 70, 590, 42, (233, 204, 145), font='sigil')
-        if all(self.selected):
-            for index, letter in enumerate(self.selected):
-                self.center_text(ABILITIES[letter]['name'], 352+index*152, 603, 24,
-                                 (143, 228, 217), font='engraved')
-        else:
-            self.text('네 지표를 모두 선택하면 던전의 문이 열립니다.', 300, 611, 18, (182, 177, 163))
-        self.stone_panel(938, 655, 272, 69, all(self.selected))
-        self.text('던전 입장  Enter', 967, 673, 24,
-                  (239, 218, 172) if all(self.selected) else (130, 131, 138), font='engraved')
-        self.text('마우스 선택    Enter 입장    Esc 타이틀로    F11 전체화면', 68, 697, 18, (158, 170, 197))
-        if self.hovered_ability:
-            self.draw_ability_tooltip()
+        self.selection.draw(self)
 
     def wrap_text(self, text, max_width, size=18):
         lines, line = [], ''
@@ -536,8 +499,8 @@ class View:
         self.screenshot(out / '00_controls.png')
         self.change_mode('selection')
         for index, letter in enumerate('INTJ'):
-            option = PAIRS[index].index(letter)
-            self.click(80+index*292, 280+option*150)
+            self.handle_key(ord(letter.lower()))
+            self.update(0.2)
         self.hovered_ability = None
         self.draw()
         self.screenshot(out / '01_mbti_selection.png')
