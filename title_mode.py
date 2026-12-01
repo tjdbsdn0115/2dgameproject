@@ -3,12 +3,12 @@ import math
 
 
 class TitleMode:
-    labels = ('던전 입장', '조작 방법', '게임 종료')
+    labels = ('던전 입장', '탐험 안내', '기록 보관함', '게임 종료')
     menu_x = 104
-    menu_y = 422
+    menu_y = 400
     menu_width = 364
-    menu_height = 62
-    menu_gap = 78
+    menu_height = 56
+    menu_gap = 68
 
     def __init__(self):
         self.elapsed = 0.0
@@ -32,7 +32,9 @@ class TitleMode:
             view.selected = [None] * 4
             view.change_mode('selection')
         elif self.selected == 1:
-            self.help_open = True
+            view.open_guide(0)
+        elif self.selected == 2:
+            view.open_guide(3)
         else:
             return False
         return True
@@ -96,6 +98,7 @@ class TitleMode:
             ('WASD / 방향키', '캐릭터 이동'),
             ('Space', '대화 · 퍼즐 조사 · 열쇠 · 출구'),
             ('1 · 2 · 3 · 4', '장착한 네 가지 능력 사용'),
+            ('숫자 / Enter', '퍼즐 입력 / 제출 · H 단서'),
             ('R / Enter', '유형 재선택 / 결과에서 재도전'),
             ('F11 / Alt+Enter', '전체화면 · 창 모드 전환'),
             ('Esc', '퍼즐 닫기 / 선택·결과에서 타이틀'),
