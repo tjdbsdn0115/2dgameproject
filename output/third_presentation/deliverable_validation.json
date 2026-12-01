@@ -50,5 +50,19 @@
     4528,
     7571
   ],
-  "demo_show_file": "04_시연바로재생.ppsx"
+  "demo_show_file": "04_시연바로재생.ppsx",
+  "history_reorganization": {
+    "snapshot_head": "528a7db18028eda11b2fc951ebf79fcd20cbfd2a",
+    "snapshot_total_commits": 78,
+    "snapshot_post_nov17_commits": 42,
+    "final_post_nov17_commits_including_report_save": 43,
+    "base_history_commits_unchanged": 36,
+    "source_change_commits": 41,
+    "game_code_matches_preserved_target_tree": true,
+    "historical_dates_fabricated": false,
+    "remote_history_modified": false,
+    "backup_branch": "backup/before-history-split-20261201-161511",
+    "working_files_backup": "backup/working-files-before-history-split-20261201-161511",
+    "presentation_statistics_remain_creation_time_snapshot": true
+  }
 }

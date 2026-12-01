@@ -1,7 +1,7 @@
 {
   "00_README.txt": {
-    "bytes": 1869,
-    "sha256": "75129c9ff4d0afa171a99ec7ebf8c385797714c714f505b75f67f94e8572c160"
+    "bytes": 2198,
+    "sha256": "aaac4e366766c6b3d3dc8167adafdc9fd7a02fad92aea80e6ec04211dc49fefb"
   },
   "01_MBTI_Dungeon_3차발표_서윤우.pptx": {
     "bytes": 9061588,
@@ -32,20 +32,20 @@
     "sha256": "6b80a6633ee896d88aa13554683d0b6fc1fd18e8626bdf99fb280fdf18091303"
   },
   "08_이번작업_실제커밋로그.txt": {
-    "bytes": 640,
-    "sha256": "7388e86c1894969c4a934fd6bcd69ccf0e7b7dec368b66d141d40245c3bfd2a4"
+    "bytes": 5521,
+    "sha256": "39e54bb5893035222856c787c1425e04bb84a840a15a264c65b4db9d3d67b745"
   },
   "audit-report-slide.png": {
     "bytes": 213905,
     "sha256": "ad2081018adfc9149aa501d795d5dd7a0b79828004da82f178839227ad169f05"
   },
   "audit.py": {
-    "bytes": 7133,
-    "sha256": "8c7e6601aefdff2975e894eb6a855e5c027bbc45883df8e1fc2bc02765dbbfff"
+    "bytes": 9346,
+    "sha256": "e8f083f69fc630f59e56a39652f7ab074ed1facbca30f5820683376e9cb93ba1"
   },
   "deliverable_validation.json": {
-    "bytes": 1448,
-    "sha256": "306a85d7f3de8c18066a39d97d2a868e2f1fc10b88da7528c76173a338d3463a"
+    "bytes": 2124,
+    "sha256": "7f517471a42fc034f9dd9a602c18fa72cd462a7184b415292322716d087e1c60"
   },
   "demo_capture_evidence.json": {
     "bytes": 1568,
@@ -56,12 +56,12 @@
     "sha256": "834069a6383599017e3fcaeff24eb2be9879b38d0ff608093cc490435d8af1f8"
   },
   "git-audit-data.json": {
-    "bytes": 12761,
-    "sha256": "2d24828c9bd7ae72d876234466e179f814a4ce3bfd119da83420935857dbd668"
+    "bytes": 30011,
+    "sha256": "90146fc48db7799a6cb69120411a5e0267acf9396eb3d141d3c7667194e8f933"
   },
   "git-audit-report.html": {
-    "bytes": 11232,
-    "sha256": "ff223c774922c2a1ce3f4a4b52958cb99567e3c6d683241b1fc994a01fdbfecc"
+    "bytes": 20230,
+    "sha256": "73ec6bf9bfb6c9f51a8596c35677998d3b1d0576f1bdeaa49c0d9fa7abf12221"
   },
   "powerpoint_playback_validation.json": {
     "bytes": 326,
