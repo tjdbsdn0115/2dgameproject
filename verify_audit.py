@@ -20,6 +20,12 @@ def main():
     actual = audit.read_commits('HEAD', today)
     assert data['total_commits'] == len(actual)
     assert sum(r['commits'] for r in data['daily']) == len(actual)
+    if data['original_history_in_main']:
+        current_ids = {c['sha'] for c in actual}
+        assert all(c['sha'] in current_ids for c in archive['requested_commits'])
+        current_days = {r['date']: r['commits'] for r in data['daily']}
+        assert current_days['2026-11-23'] == 5 and current_days['2026-11-28'] == 1
+        assert current_days['2026-11-27'] == current_days['2026-11-29'] == 0
     for item in archive['requested_commits']:
         source = audit.read_commits(item['sha'], today)[0]
         assert source == item

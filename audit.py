@@ -76,21 +76,27 @@ def collect(as_of):
         history = json.loads(history_path.read_text(encoding='utf-8'))
         archived = original_history(history, as_of)
         segment = set(git('rev-list', f"{history['base']}..HEAD").splitlines())
+        original_ids = {c['sha'] for c in archived['commits']}
+        restored_originals = segment & original_ids
+        segment -= original_ids
         history = {key: history[key] for key in (
             'base', 'original_head', 'original_history_backup', 'working_files_backup',
             'reconstructed_at', 'historical_dates_fabricated', 'source_changes_reconstructed')}
         history['commits'] = [c for c in commits if c['sha'] in segment]
         history['count'] = len(history['commits'])
+        history['restored_original_commit_count'] = len(restored_originals)
     return {'as_of': as_of.isoformat(), 'branch': git('branch', '--show-current'),
             'head': git('rev-parse', 'HEAD'), 'remote': remote,
             'generated_at': datetime.now(KST).isoformat(), 'history_reorganization': history,
             'original_history': archived,
+            'original_history_in_main': bool(archived) and all(
+                c['sha'] in {entry['sha'] for entry in commits} for c in archived['commits']),
             'start_date': first.isoformat(), 'last_commit_date': last.isoformat(),
             'development_days': (as_of-first).days+1, 'commit_span_days': (last-first).days+1,
             'total_commits': len(commits),
             'active_days': len(counts), 'daily': [{'date': d, 'commits': counts[d]} for d in days],
             'working_tree_dirty': bool(git('status', '--porcelain')),
-            'definition': 'HEAD에서 도달 가능한 커밋, 작성일을 한국 시간으로 변환. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.',
+            'definition': 'HEAD에서 도달 가능한 고유 커밋, 작성일을 한국 시간으로 변환. 보존한 원본 이력과 재구성 커밋을 모두 포함하므로 작업 건수와 다릅니다. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.',
             'source_note': '교수님 원본 audit.py가 제공되지 않아 작성한 로컬 집계 도구. 실제 Git 이력만 사용.',
             'commits': commits}
 
