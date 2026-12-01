@@ -32,8 +32,8 @@
     "puzzle_title": "룬을 잇는 길",
     "puzzle_mistakes": 0
   },
-  "git_snapshot_head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
-  "git_snapshot_commits": 80,
+  "git_snapshot_head": "f2c1b72e4e3b23683a76abddb0f7c0a005e695b1",
+  "git_snapshot_commits": 96,
   "development_days": 29,
   "historical_dates_modified": false,
   "presentation_save_commit_excluded_from_snapshot": false,
@@ -52,10 +52,10 @@
   ],
   "demo_show_file": "04_시연바로재생.ppsx",
   "history_reorganization": {
-    "snapshot_head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
-    "snapshot_total_commits": 80,
-    "snapshot_post_nov17_commits": 44,
-    "final_post_nov17_commits_including_report_save": 45,
+    "snapshot_head": "f2c1b72e4e3b23683a76abddb0f7c0a005e695b1",
+    "snapshot_total_commits": 96,
+    "snapshot_post_nov17_commits": 49,
+    "final_post_nov17_commits_including_report_save": 50,
     "base_history_commits_unchanged": 36,
     "source_change_commits": 41,
     "game_code_matches_preserved_target_tree": true,
@@ -73,17 +73,18 @@
   },
   "original_history_total": 47,
   "original_history_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
-  "ppt_page2_original_dates_verified": false,
+  "ppt_page2_original_dates_verified": true,
   "ppt_demo_slide_xml_unchanged": true,
-  "post_base_commits_snapshot": 44,
-  "post_base_commits_including_presentation_save": 45,
+  "post_base_commits_snapshot": 49,
+  "post_base_commits_including_presentation_save": 50,
   "audit_report_image": {
     "file": "audit-report-slide.png",
     "size": "1920x1080",
-    "method": "Matched user guide PDF page 6: four top cards, left daily chart, right activity summary",
-    "sha256": "91ea20d0e59403fe932994c2312182d2c3660ba8542a273d23a5be112aab076d",
+    "method": "Guide PDF page 6 layout, actual main commit dates including Nov23 and Nov28",
+    "sha256": "b62f0fb4d49ec86cbd432d462dbaff72ec19262795648c7823c7c6ebccb574e2",
     "embedded_in_slide_2": true,
     "intro_and_demo_slide_xml_preserved": true
   },
-  "guide_reference_page": 6
+  "guide_reference_page": 6,
+  "original_history_in_main": true
 }

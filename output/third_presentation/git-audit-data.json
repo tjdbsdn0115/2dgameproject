@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-01",
   "branch": "main",
-  "head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
+  "head": "f2c1b72e4e3b23683a76abddb0f7c0a005e695b1",
   "remote": "https://github.com/tjdbsdn0115/2dgameproject.git",
-  "generated_at": "2026-12-01T16:31:16.172670+09:00",
+  "generated_at": "2026-12-01T16:51:08.411528+09:00",
   "history_reorganization": {
     "base": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
     "original_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
@@ -13,6 +13,41 @@
     "historical_dates_fabricated": false,
     "source_changes_reconstructed": 41,
     "commits": [
+      {
+        "sha": "f2c1b72e4e3b23683a76abddb0f7c0a005e695b1",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:51:07+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "통계: main에 보존한 11월 원본 날짜를 일별 그래프에 반영"
+      },
+      {
+        "sha": "4296af8bc4bae056a6556bf3341d00b5966ab627",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:50:31+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "이력: 11월 23일과 28일의 실제 원본 커밋을 main에 보존"
+      },
+      {
+        "sha": "88ed1f436f534cf7b8335e6f1dc1dff3d5fd5ab5",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:47:52+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "발표: 가이드 예시와 같은 Git 활동 보고서 형식 적용"
+      },
+      {
+        "sha": "030f6a5ceea367d351e4c44ca632d6a0eadc5b01",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:43:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "발표: Git 통계 보고서 이미지를 두 번째 슬라이드에 삽입"
+      },
+      {
+        "sha": "42491c92cda620d82703c23e8022b7a2b675fba9",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:34:05+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "발표: 원본 커밋 날짜를 반영한 통계와 PPT 및 대본 갱신"
+      },
       {
         "sha": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
         "date": "2026-12-01",
@@ -322,7 +357,8 @@
         "subject": "리소스: 가시 함정과 봉인 문 및 석판 이미지 추가"
       }
     ],
-    "count": 44
+    "count": 49,
+    "restored_original_commit_count": 11
   },
   "original_history": {
     "head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
@@ -735,12 +771,13 @@
       }
     ]
   },
+  "original_history_in_main": true,
   "start_date": "2026-11-03",
   "last_commit_date": "2026-12-01",
   "development_days": 29,
   "commit_span_days": 29,
-  "total_commits": 80,
-  "active_days": 3,
+  "total_commits": 96,
+  "active_days": 5,
   "daily": [
     {
       "date": "2026-11-03",
@@ -824,7 +861,7 @@
     },
     {
       "date": "2026-11-23",
-      "commits": 0
+      "commits": 5
     },
     {
       "date": "2026-11-24",
@@ -844,7 +881,7 @@
     },
     {
       "date": "2026-11-28",
-      "commits": 0
+      "commits": 1
     },
     {
       "date": "2026-11-29",
@@ -856,13 +893,48 @@
     },
     {
       "date": "2026-12-01",
-      "commits": 44
+      "commits": 54
     }
   ],
   "working_tree_dirty": true,
-  "definition": "HEAD에서 도달 가능한 커밋, 작성일을 한국 시간으로 변환. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.",
+  "definition": "HEAD에서 도달 가능한 고유 커밋, 작성일을 한국 시간으로 변환. 보존한 원본 이력과 재구성 커밋을 모두 포함하므로 작업 건수와 다릅니다. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.",
   "source_note": "교수님 원본 audit.py가 제공되지 않아 작성한 로컬 집계 도구. 실제 Git 이력만 사용.",
   "commits": [
+    {
+      "sha": "f2c1b72e4e3b23683a76abddb0f7c0a005e695b1",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:51:07+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "통계: main에 보존한 11월 원본 날짜를 일별 그래프에 반영"
+    },
+    {
+      "sha": "4296af8bc4bae056a6556bf3341d00b5966ab627",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:50:31+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "이력: 11월 23일과 28일의 실제 원본 커밋을 main에 보존"
+    },
+    {
+      "sha": "88ed1f436f534cf7b8335e6f1dc1dff3d5fd5ab5",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:47:52+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "발표: 가이드 예시와 같은 Git 활동 보고서 형식 적용"
+    },
+    {
+      "sha": "030f6a5ceea367d351e4c44ca632d6a0eadc5b01",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:43:22+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "발표: Git 통계 보고서 이미지를 두 번째 슬라이드에 삽입"
+    },
+    {
+      "sha": "42491c92cda620d82703c23e8022b7a2b675fba9",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:34:05+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "발표: 원본 커밋 날짜를 반영한 통계와 PPT 및 대본 갱신"
+    },
     {
       "sha": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
       "date": "2026-12-01",
@@ -1170,6 +1242,83 @@
       "authored_at": "2026-12-01T16:15:18+09:00",
       "author": "tjdbsdn0115",
       "subject": "리소스: 가시 함정과 봉인 문 및 석판 이미지 추가"
+    },
+    {
+      "sha": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T10:55:44+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 핵심 시연과 실제 Git 통계를 담은 최종 발표본 저장"
+    },
+    {
+      "sha": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T10:47:51+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "chore: 실제 Git 이력 기반 개발 통계 도구 추가"
+    },
+    {
+      "sha": "cf2e6eb36415a37ff6aaceedbe357b913800091d",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T10:47:51+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 완성판 실행 안내와 게임 배포 묶음 추가"
+    },
+    {
+      "sha": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T10:47:51+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "test: 96개 탈출 경로와 안내 및 기록 저장 검증"
+    },
+    {
+      "sha": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T10:47:50+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 세 석판 시험과 능력 봉인 및 자유 탐험 완성"
+    },
+    {
+      "sha": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+      "date": "2026-11-28",
+      "authored_at": "2026-11-28T18:14:14+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 능력 선택을 4단계와 최종 완성 화면으로 개편"
+    },
+    {
+      "sha": "79de541fe747b361f34f5c109f44e73af0e78255",
+      "date": "2026-11-23",
+      "authored_at": "2026-11-23T14:13:31+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 던전 플레이와 퍼즐 및 탈출 결과 화면 저장"
+    },
+    {
+      "sha": "c28f1b5d414b1ab9d367b87487a54aa378308198",
+      "date": "2026-11-23",
+      "authored_at": "2026-11-23T14:13:23+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 던전 공략과 조작 및 초기 밸런스 수치 정리"
+    },
+    {
+      "sha": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+      "date": "2026-11-23",
+      "authored_at": "2026-11-23T14:13:22+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "test: 16개 MBTI의 기본 경로 탈출과 던전 규칙 검증"
+    },
+    {
+      "sha": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "date": "2026-11-23",
+      "authored_at": "2026-11-23T14:13:22+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 던전 탐색부터 퍼즐 탈출과 재도전까지 구현"
+    },
+    {
+      "sha": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+      "date": "2026-11-23",
+      "authored_at": "2026-11-23T14:13:21+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "art: 가시 함정과 봉인된 문 및 석판 리소스 추가"
     },
     {
       "sha": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
