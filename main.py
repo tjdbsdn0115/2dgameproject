@@ -12,6 +12,9 @@ from title_mode import TitleMode
 from puzzle_mode import PuzzleMode
 from result_mode import ResultMode
 from selection_mode import SelectionMode
+from message_overlay import MessageOverlay
+from player_guide import PlayerGuide, PauseMenu, MODE_LABELS, HOW_TO
+from records_store import RecordsStore, stamp_result
 
 
 def main():
@@ -33,6 +36,7 @@ def main():
         p.SDL_MaximizeWindow(p.window)
         previous = time.perf_counter()
         pressed = set()
+        held_keys = set()
         running = True
         while running:
             now = time.perf_counter()
@@ -42,7 +46,11 @@ def main():
                     running = False
                 elif event.type == p.SDL_KEYUP:
                     pressed.discard(event.key)
+                    held_keys.discard(event.key)
                 elif event.type == p.SDL_KEYDOWN:
+                    if event.key in held_keys:
+                        continue
+                    held_keys.add(event.key)
                     pressed.add(event.key)
                     previous_mode = view.mode
                     running = view.handle_key(event.key)
@@ -61,6 +69,8 @@ def main():
                 break
             if not p.SDL_GetWindowFlags(p.window) & p.SDL_WINDOW_INPUT_FOCUS:
                 pressed.clear()
+                held_keys.clear()
+                view.pause()
             if not p.SDL_GetMouseFocus():
                 view.hovered_ability = None
             dx = int(p.SDLK_d in pressed or p.SDLK_RIGHT in pressed) - int(p.SDLK_a in pressed or p.SDLK_LEFT in pressed)
@@ -74,7 +84,7 @@ def main():
 
 
 class View:
-    def __init__(self, p):
+    def __init__(self, p, records_path=None):
         self.p = p
         p.SDL_SetWindowResizable(p.window, p.SDL_TRUE)
         # SDL also maps mouse events into these logical game coordinates.
@@ -113,7 +123,17 @@ class View:
         self.title = TitleMode()
         self.puzzle = PuzzleMode()
         self.result_screen = ResultMode()
-        self.records = []
+        self.record_store = None if records_path is False else RecordsStore(records_path)
+        self.records = self.record_store.load() if self.record_store else []
+        self.save_error = False
+        self.expedition = 'trial'
+        self.guide = PlayerGuide()
+        self.pause_menu = PauseMenu()
+        self.guide_return = 'title'
+        self.pause_return = 'play'
+        self.notice = MessageOverlay()
+        self.notice_game = None
+        self.notice_revision = None
 
     def rect(self, x, y, w, h, color, alpha=255):
         p = self.p
@@ -148,6 +168,7 @@ class View:
 
     def change_mode(self, mode):
         self.mode = mode
+        self.notice.close()
         self.hovered_ability = None
         if mode == 'title':
             self.title = TitleMode()
@@ -156,7 +177,49 @@ class View:
             self.selected = [None]*4
             self.selection = SelectionMode()
         elif mode == 'puzzle':
-            self.puzzle = PuzzleMode()
+            self.puzzle = PuzzleMode(game=self.game)
+        elif mode == 'play':
+            self.present_message()
+
+    def present_message(self, title=None):
+        game = self.game
+        if self.mode != 'play' or game is None or game.finished:
+            return
+        if self.notice_game is game and self.notice_revision == game.message_revision:
+            return
+        self.notice_game, self.notice_revision = game, game.message_revision
+        if game.message_location == 'footer':
+            self.notice.close()
+            return
+        if title is None:
+            title = '기록관의 이야기' if game.message.startswith('기록관') else '던전의 전언'
+        self.notice.show(game.message, title)
+        game.walking = False
+
+    def open_guide(self, page=0):
+        if self.notice.visible or (self.mode == 'play' and self.game is not None and self.game.finished):
+            return
+        self.guide_return = self.mode
+        self.guide.page = page
+        self.guide.record_mode = self.game.expedition if self.game else self.expedition
+        self.guide.record_kind = self.game.puzzle['kind'] if self.game else 'order'
+        if self.game:
+            self.game.walking = False
+        self.change_mode('guide')
+
+    def close_guide(self):
+        self.change_mode(self.guide_return)
+
+    def pause(self):
+        if self.mode not in ('play', 'puzzle') or self.notice.visible or self.game.finished:
+            return
+        self.pause_return = self.mode
+        self.pause_menu = PauseMenu()
+        self.game.walking = False
+        self.change_mode('pause')
+
+    def resume(self):
+        self.change_mode(self.pause_return)
 
     def update(self, dt, dx=0, dy=0):
         if self.mode == 'logo':
@@ -164,10 +227,24 @@ class View:
         elif self.mode == 'title':
             self.title.update(self, dt)
         elif self.mode == 'play':
+            if not self.game.finished:
+                self.present_message()
+                if self.notice.visible:
+                    self.notice.update(dt)
+                    return
             self.game.update(dt, dx, dy)
             if self.game.finished:
-                self.records.append(dict(self.game.result))
+                self.records.append(stamp_result(self.game.result))
+                self.records = self.records[-500:]
+                if self.record_store:
+                    try:
+                        self.record_store.save(self.records)
+                        self.save_error = False
+                    except OSError:
+                        self.save_error = True
                 self.change_mode('result')
+            else:
+                self.present_message()
         elif self.mode == 'puzzle':
             self.game.update(dt)
         elif self.mode == 'selection':
@@ -179,6 +256,19 @@ class View:
         if key == p.SDLK_F11 or (key == p.SDLK_RETURN and p.SDL_GetModState() & p.KMOD_ALT):
             self.toggle_fullscreen()
             return True
+        if self.mode == 'guide':
+            return self.guide.handle_key(self, key)
+        if self.mode == 'pause':
+            if key == p.SDLK_F1:
+                self.open_guide(0)
+                return True
+            return self.pause_menu.handle_key(self, key)
+        if key == p.SDLK_F1 and self.mode in ('play', 'puzzle', 'title', 'result', 'selection'):
+            self.open_guide(0)
+            return True
+        if key == p.SDLK_p and self.mode in ('play', 'puzzle'):
+            self.pause()
+            return True
         if self.mode == 'logo':
             return self.logo.handle_key(self, key)
         if self.mode == 'title':
@@ -189,18 +279,26 @@ class View:
             return self.result_screen.handle_key(self, key)
         if self.mode == 'selection':
             return self.selection.handle_key(self, key)
+        if self.mode == 'play' and self.notice.visible:
+            if key in (p.SDLK_RETURN, p.SDLK_ESCAPE):
+                self.notice.dismiss()
+            return True
         if key == p.SDLK_ESCAPE:
-            return False
+            self.pause()
+            return True
         if self.mode == 'play':
             if key == p.SDLK_r:
                 self.game = None
                 self.change_mode('selection')
             elif key in (p.SDLK_1, p.SDLK_2, p.SDLK_3, p.SDLK_4):
                 self.game.use(key-p.SDLK_1)
+                self.present_message(f"능력 · {self.game.slots[key-p.SDLK_1][1]['name']}")
             elif key == p.SDLK_SPACE:
                 self.game.interact()
                 if self.game.puzzle_open:
                     self.change_mode('puzzle')
+                else:
+                    self.present_message()
         return True
 
     def toggle_fullscreen(self):
@@ -224,14 +322,18 @@ class View:
 
     def start(self):
         if self.mode == 'selection' and self.selection.step == 4 and all(self.selected):
-            self.game = Game(''.join(self.selected))
+            self.game = Game(''.join(self.selected), expedition=self.expedition)
             self.change_mode('play')
 
     def retry(self):
-        self.game = Game(self.game.mbti)
+        self.game = Game(self.game.mbti, expedition=self.game.expedition)
         self.change_mode('play')
 
     def click(self, x, y):
+        if self.mode == 'guide':
+            return self.guide.click(self, x, y)
+        if self.mode == 'pause':
+            return self.pause_menu.click(self, x, y)
         if self.mode == 'logo':
             self.change_mode('title')
             return True
@@ -241,6 +343,9 @@ class View:
             return self.puzzle.click(self, x, y)
         if self.mode == 'result':
             return self.result_screen.click(self, x, y)
+        if self.mode == 'play' and self.notice.visible:
+            self.notice.click(x, y)
+            return True
         if self.mode != 'selection':
             return True
         return self.selection.click(self, x, y)
@@ -263,12 +368,23 @@ class View:
             self.logo.draw(self)
         elif self.mode == 'title':
             self.title.draw(self)
+        elif self.mode in ('guide', 'pause'):
+            if self.game:
+                self.draw_dungeon()
+            else:
+                self.title_background.draw(640, 400, 1280, 800)
+            if self.mode == 'guide':
+                self.guide.draw(self)
+            else:
+                self.pause_menu.draw(self)
         elif self.mode in ('play', 'puzzle', 'result'):
             self.draw_dungeon()
             if self.mode == 'puzzle':
                 self.puzzle.draw(self)
             elif self.mode == 'result':
                 self.result_screen.draw(self)
+            elif self.notice.visible:
+                self.notice.draw(self)
         else:
             self.draw_selection()
 
@@ -296,10 +412,6 @@ class View:
         ability = ABILITIES[letter]
         lines = self.wrap_text(ability['details'], 372)
         condition = ability['condition']
-        if letter in 'EFT':
-            condition += f" · {ability['range']}px 이내"
-        elif letter == 'I':
-            condition += f" · 반경 {ability['range']}px"
         conditions = self.wrap_text(condition, 372)
         height = 160+(len(lines)+len(conditions))*25
         x, y = min(left+16, 844), min(top+138, 784-height)
@@ -351,7 +463,7 @@ class View:
     def draw_dungeon(self):
         g = self.game
         self.text('MBTI DUNGEON', 40, 24, 30, font='display')
-        self.text(MAP['name'], 40, 73, 18, (94, 225, 218))
+        self.text(MAP['name']+' · '+MODE_LABELS[g.expedition], 40, 73, 18, (94, 225, 218))
         self.text(g.objective, 405, 75, 18, (224, 203, 159))
         ox, oy, tile = 40, 128, g.tile
         self.draw_dungeon_terrain(ox, oy, tile)
@@ -361,7 +473,10 @@ class View:
             if state in ('active', 'warning'):
                 self.rect(x-20, y-20, 40, 40,
                           (210, 69, 77) if state == 'active' else (226, 169, 67), 65)
-            self.prop(0 if state == 'active' else 1, x-24, y-24, 48, 48)
+            if g.trap_profile(index).get('kind') == 'fire':
+                self.draw_fire_trap(x, y, state, g.trap_clock)
+            else:
+                self.prop(0 if state == 'active' else 1, x-24, y-24, 48, 48)
             if state == 'paused':
                 self.rect(x-17, y-18, 34, 2, (103, 232, 219))
                 self.rect(x-17, y+16, 34, 2, (103, 232, 219))
@@ -376,6 +491,10 @@ class View:
                 self.rect(ox+door_x-23, oy+door_y-24, 4, 48, (111, 139, 151))
                 self.rect(ox+door_x+19, oy+door_y-24, 4, 48, (111, 139, 151))
         nx, ny = g.position('npc')
+        if g.balanced and not g.attuned[0] and g.mbti[0] == 'I':
+            rx, ry = g.position('echo')
+            self.prop(3, ox+rx-18, oy+ry-20, 36, 40)
+            self.center_text('메아리 · 1번 집중', ox+rx, oy+ry-43, 16, (119, 228, 211))
         npc_scale = min(48/self.npc_guide.w, 64/self.npc_guide.h)
         self.npc_guide.draw(ox+nx, 800-(oy+ny-8),
                             self.npc_guide.w*npc_scale, self.npc_guide.h*npc_scale)
@@ -386,7 +505,7 @@ class View:
         self.prop(3, ox+px-24, oy+py-32, 48, 52)
         self.text('석판', ox+px-15, oy+py-60, 16, (240, 197, 114))
         kx, ky = g.position('key')
-        if not g.has_key:
+        if not g.has_key and g.key_revealed:
             self.sprite(0, 2, ox+kx-22, oy+ky-25, 44, 50)
             if g.active('S'):
                 self.text('열쇠', ox+kx-18, oy+ky-55, 18, (240, 197, 114))
@@ -408,6 +527,22 @@ class View:
             self.center_text(prompt, max(180, min(850, ox+g.x)), min(670, oy+g.y+32),
                              16, (245, 220, 163))
         self.draw_hud()
+
+    def draw_fire_trap(self, x, y, state, clock):
+        self.rect(x-20, y-20, 40, 40, (56, 39, 43))
+        self.rect(x-17, y-17, 34, 34, (20, 22, 30))
+        color = {'active': (255, 113, 44), 'warning': (235, 178, 76),
+                 'paused': (103, 232, 219), 'safe': (112, 79, 68)}[state]
+        for offset in (-11, 0, 11):
+            self.rect(x+offset-3, y-11, 6, 23, color)
+        if state == 'active':
+            for index, offset in enumerate((-11, 0, 11)):
+                height = 19+7*math.sin(clock*15+index*2)
+                self.rect(x+offset-5, y-height, 10, height+9, (224, 65, 35), 210)
+                self.rect(x+offset-3, y-height+6, 6, height, (255, 172, 52))
+                self.rect(x+offset-1, y-6, 2, 13, (255, 231, 144))
+        elif state == 'warning':
+            self.rect(x-17, y+14, 34, 3, color)
 
     def prop(self, index, x, y, width, height):
         cell = self.prop_cell
@@ -460,20 +595,22 @@ class View:
         self.text('장착 능력  1~4', 1032, 255, 16, (166, 183, 201))
         for i, (letter, a) in enumerate(g.slots):
             y = 284+i*73
-            self.text(f"{i+1}   {letter} {a['name']}", 1032, y, 21)
+            seal = (' ◆' if g.attuned[i] else ' ◇') if g.balanced else ''
+            self.text(f"{i+1}  {letter} {a['name']}{seal}", 1032, y, 21)
             remaining = g.cooldowns[letter]
             status = f'대기 {remaining:.1f}초' if remaining > 0 else '사용 가능'
             if g.active(letter):
                 status = f'효과 {g.effects[letter]:.1f}초 / {remaining:.1f}초'
             self.text(status, 1032, y+32, 16, (94, 225, 218))
         self.text('열쇠 획득' if g.has_key else '열쇠 미획득', 1032, 581, 18, (240, 197, 114))
-        self.text('봉인 해제' if g.door_open else '봉인된 문', 1032, 618, 16)
+        self.text(f'능력 봉인 {sum(g.attuned)} / 4' if g.balanced else
+                  ('봉인 해제' if g.door_open else '봉인된 문'), 1032, 618, 16)
         self.text(f'{g.elapsed:05.1f}초', 1032, 653, 21)
         self.text(f'피격 {g.hits}회 / 피해 {g.damage_taken}', 1032, 694, 16)
-        for index, line in enumerate(self.wrap_text(g.message, 1200)):
-            if index < 2:
+        if self.mode == 'play' and g.message_location == 'footer':
+            for index, line in enumerate(self.wrap_text(g.message, 1200)[:2]):
                 self.text(line, 40, 715+index*23, 18)
-        self.text('WASD 이동    Space 상호작용    1~4 능력    R 재선택    Esc 종료    F11 전체화면',
+        self.text('WASD 이동  Space 상호작용  1~4 능력  F1 능력 안내  P/Esc 일시정지  F11 전체화면',
                   40, 773, 16, (158, 170, 197))
 
     def screenshot(self, path):
@@ -494,9 +631,10 @@ class View:
         self.title.elapsed = 1.0
         self.draw()
         self.screenshot(out / '00_title.png')
-        self.title.help_open = True
+        self.open_guide(2)
         self.draw()
         self.screenshot(out / '00_controls.png')
+        self.close_guide()
         self.change_mode('selection')
         for index, letter in enumerate('INTJ'):
             self.handle_key(ord(letter.lower()))
@@ -505,6 +643,7 @@ class View:
         self.draw()
         self.screenshot(out / '01_mbti_selection.png')
         self.start()
+        self.notice.close()
         self.draw()
         self.screenshot(out / '02_dungeon.png')
         self.game.x, self.game.y = 6*48-14, 3.5*48
