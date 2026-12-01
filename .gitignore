@@ -14,3 +14,4 @@ Thumbs.db
 
 # Private build dependencies and verification intermediates
 .build/
+saves/
