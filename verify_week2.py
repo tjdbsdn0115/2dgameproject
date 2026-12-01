@@ -47,7 +47,7 @@ def verify():
         assert not game.use(index), letter
         assert game.active(letter), letter
         if letter == 'F':
-            assert game.npc_hp == 75
+            assert game.npc_hp == 100
         if letter == 'J':
             assert not game.trap_on
         if letter == 'P':
@@ -67,7 +67,7 @@ def verify():
     g.interact()
     g.x, g.y = g.position('exit')
     g.interact()
-    assert g.cleared
+    assert not g.cleared and not g.has_key
     reset = Game(g.mbti)
     assert not reset.has_key and not reset.cleared and all(v == 0 for v in reset.effects.values())
     start = tuple(int(v) for v in MAP['spawn'])
