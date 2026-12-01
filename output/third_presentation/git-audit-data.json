@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-01",
   "branch": "main",
-  "head": "528a7db18028eda11b2fc951ebf79fcd20cbfd2a",
+  "head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
   "remote": "https://github.com/tjdbsdn0115/2dgameproject.git",
-  "generated_at": "2026-12-01T16:23:55.292922+09:00",
+  "generated_at": "2026-12-01T16:31:16.172670+09:00",
   "history_reorganization": {
     "base": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
     "original_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
@@ -14,265 +14,732 @@
     "source_changes_reconstructed": 41,
     "commits": [
       {
+        "sha": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:31:15+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "통계: 원본의 11월 23일과 28일 기록을 별도 표시"
+      },
+      {
+        "sha": "3c5a59caaebeb630d29b43559d0d1d8572f0c13d",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:24:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "문서: 한국어 커밋 목록과 세분화 이력 보고서 저장"
+      },
+      {
         "sha": "528a7db18028eda11b2fc951ebf79fcd20cbfd2a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:23:12+09:00",
         "author": "tjdbsdn0115",
         "subject": "도구: 세분화 이력과 최근 50개 한국어 커밋을 통계에 표시"
       },
       {
         "sha": "150889c7a41227187a64ac95f16cf61770d53439",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:28+09:00",
         "author": "tjdbsdn0115",
         "subject": "수정: 시연 영상 자동 재생과 최신 통계 및 안내 화면 반영"
       },
       {
         "sha": "9d7c8c3f936146a59d9319a5a0ce8c1c2afd3cf6",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:28+09:00",
         "author": "tjdbsdn0115",
         "subject": "발표: 제출 체크리스트와 실제 통계 및 검증 자료 묶음 저장"
       },
       {
         "sha": "0a5ff3db98ee13a6b4b85b3e2cbdbb38924072cb",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:28+09:00",
         "author": "tjdbsdn0115",
         "subject": "시연: 핵심 능력과 석판 및 최종 탈출 영상과 PDF 저장"
       },
       {
         "sha": "4cbb48f3c8ebee84f71c8d47fdbb9b8beaa9b80a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:28+09:00",
         "author": "tjdbsdn0115",
         "subject": "발표: 구십 초 대본과 화면 전환 시간표 작성"
       },
       {
         "sha": "dfacaf896946fa10decb5a39b8cec2247ce192d5",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:27+09:00",
         "author": "tjdbsdn0115",
         "subject": "발표: 게임 소개와 통계 및 시연을 담은 발표 슬라이드 저장"
       },
       {
         "sha": "fe470ef42c469138ce82380cb85a372d1e73bfcf",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:27+09:00",
         "author": "tjdbsdn0115",
         "subject": "도구: 실제 Git 이력을 집계하는 개발 통계 생성기 추가"
       },
       {
         "sha": "4e037934ea4603372e4e02b2ce2ffbdd69e599b3",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:27+09:00",
         "author": "tjdbsdn0115",
         "subject": "배포: 완성판 게임 압축 파일과 무결성 해시 저장"
       },
       {
         "sha": "ca28e21e09266ab28abaf49a30fce577dafffba1",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:26+09:00",
         "author": "tjdbsdn0115",
         "subject": "문서: 오 주차 완성 범위와 실행 및 검증 방법 정리"
       },
       {
         "sha": "80955dba5deb2e19bea807968e68bea3086fb68b",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:26+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 자유 탐험과 안내서 및 기록 저장 동작 확인"
       },
       {
         "sha": "e7dab6ad28adf05a6a5c6392dae7a2e66920efce",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:26+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 봉인 도전의 모든 유형과 세 시험 탈출 경로 확인"
       },
       {
         "sha": "4b0583f97aec4a74df808db6a798f47ea123438b",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:26+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 네 단계 선택과 최종 완성 화면 입력 확인"
       },
       {
         "sha": "6aeea9183a13b54dcb5fbcc31f9961914fc36ea5",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:25+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 실제 실행 진입과 화면 전환 이벤트 확인"
       },
       {
         "sha": "5f2e1f2356c8ede376dd2349d462401d7a34b78e",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:25+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 중앙 메시지와 탐험 시간 정지 동작 확인"
       },
       {
         "sha": "339059e92a924383d2d9bfc3978365ba403ddf9a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:25+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 세 석판 시험의 출제와 정답 및 단서 점검"
       },
       {
         "sha": "e4fdf42c8acb780f7c3b85e9c9ea980a6ed84ee1",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:25+09:00",
         "author": "tjdbsdn0115",
         "subject": "배포: 게임 묶음 생성과 로컬 기록 제외 규칙 추가"
       },
       {
         "sha": "ab2afde5f2380efb451e0b5f4ffdf2274f4dd09c",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:24+09:00",
         "author": "tjdbsdn0115",
         "subject": "실행: 설치와 게임 시작 및 완성판 조작 안내 추가"
       },
       {
         "sha": "d60edbcb61b4365aec8e6edb57f29dcf78202083",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:24+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 안내서와 알림 및 퍼즐을 실제 게임 루프에 통합"
       },
       {
         "sha": "3d756e66a927c195fb9005519a37d28f552df27f",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:24+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 타이틀에 탐험 안내와 기록 열람 메뉴 연결"
       },
       {
         "sha": "678a019fc270508caa6168c98fa6529693a2f033",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:24+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 능력 설명과 최종 선택 및 탐험 방식 전환 개선"
       },
       {
         "sha": "ef2776fed9e92f114cf92d63bd6cdb0e70aedd29",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:23+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 탐험 방식별 기록 비교와 재도전 결과 표시"
       },
       {
         "sha": "14c3c20db4fbbac32da55ee72a3754b444aa3d56",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:23+09:00",
         "author": "tjdbsdn0115",
         "subject": "퍼즐: 세 시험의 조작과 능력 단서 및 재시도 표시"
       },
       {
         "sha": "68bf6268b9542eced1d62f02f1dad913e19a73ef",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:23+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 능력 안내서와 기록 비교 및 일시 정지 메뉴 구현"
       },
       {
         "sha": "2cf85da78315c754a4d9331b6b2e27197189beac",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:23+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 탐험 기록의 유효성 확인과 파일 저장 구현"
       },
       {
         "sha": "c59f05b8387374f2e12f684861ed4bfba6b143eb",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:22+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 중앙 알림과 읽는 동안의 탐험 일시 정지 구현"
       },
       {
         "sha": "39181b50a231b2707e890ef2b417dba0506a58d7",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:22+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 네 능력 봉인과 자유 탐험 및 퍼즐 보상 적용"
       },
       {
         "sha": "d0ae5471ccf8a455f983734abbd05dab68d9dcc7",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:22+09:00",
         "author": "tjdbsdn0115",
         "subject": "밸런스: 능력 효과와 함정 및 봉인 도전 규칙 조정"
       },
       {
         "sha": "338006282078a03b89846ff384642e9de315808a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:22+09:00",
         "author": "tjdbsdn0115",
         "subject": "퍼즐: 문양 추론과 룬 연결 및 순서 기억 시험 구현"
       },
       {
         "sha": "2b69bffd87b892fb77bfefa76c269211644ab8d3",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:21+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 능력 선택 완성과 이전 단계 이동 및 입력 검증"
       },
       {
         "sha": "ecb9ff5438bb573430635376c9942dbf488b094a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:21+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 네 지표를 차례로 고르는 능력 선택 단계 구성"
       },
       {
         "sha": "373d8593259f0f25b6c36f90a99b6764f206dc10",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:21+09:00",
         "author": "tjdbsdn0115",
         "subject": "자료: 던전 탐색과 석판 및 최종 탈출 화면 저장"
       },
       {
         "sha": "2b97b5e90ba2758ebea4a7153b71fa839341d57b",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:21+09:00",
         "author": "tjdbsdn0115",
         "subject": "문서: 던전 조작법과 퍼즐 공략 및 초기 밸런스 설명"
       },
       {
         "sha": "4517a64cba9e5eb086a6cb65df53ed66d97520ed",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:20+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 이동 충돌과 기본 능력 점검 결과 저장"
       },
       {
         "sha": "c2f2a1af7ec70e4b7f1cbd5a792a3dd995e628ed",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:20+09:00",
         "author": "tjdbsdn0115",
         "subject": "검증: 열여섯 유형의 기본 경로 탈출 자동 확인"
       },
       {
         "sha": "d725406a24337a42727aff9090d6be367f8cb2de",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:20+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 타이틀에서 던전 플레이 시작 연결"
       },
       {
         "sha": "884c77dad8c4a6150e7420bc165542935c322597",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:20+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 탈출 성공과 실패 및 재도전 화면 구현"
       },
       {
         "sha": "2433658fdb6d2f2d999968cadb9022b87d18d523",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:20+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 봉인 석판 퍼즐의 입력과 해제 처리"
       },
       {
         "sha": "99854e15418b892dcde92be12212564858c019c2",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:19+09:00",
         "author": "tjdbsdn0115",
         "subject": "화면: 던전 탐색과 능력 상태 및 상호작용 표시"
       },
       {
         "sha": "7026cd5f1f9dfa0a467b26ddcfebe7c9f0b13b6a",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:19+09:00",
         "author": "tjdbsdn0115",
         "subject": "기능: 이동 충돌과 함정 및 열쇠 탈출 규칙 구현"
       },
       {
         "sha": "1163b19e97021208f174aadc310dd5e52932d899",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:19+09:00",
         "author": "tjdbsdn0115",
         "subject": "데이터: 던전 배치와 초기 능력 효과 규칙 설정"
       },
       {
         "sha": "d9e1ef0859eb175223399bb150fa4356ce52644c",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:19+09:00",
         "author": "tjdbsdn0115",
         "subject": "문서: 던전 소품의 용도와 리소스 목록 정리"
       },
       {
         "sha": "1e3bd3d07a5e17af1151aa3e4b73332c774dd017",
         "date": "2026-12-01",
+        "authored_at": "2026-12-01T16:15:18+09:00",
         "author": "tjdbsdn0115",
         "subject": "리소스: 가시 함정과 봉인 문 및 석판 이미지 추가"
       }
     ],
-    "count": 42
+    "count": 44
+  },
+  "original_history": {
+    "head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+    "backup_branch": "backup/before-history-split-20261201-161511",
+    "source": "보관한 원본 Git 커밋 객체",
+    "total_commits": 47,
+    "commits": [
+      {
+        "sha": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T10:55:44+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 핵심 시연과 실제 Git 통계를 담은 최종 발표본 저장"
+      },
+      {
+        "sha": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T10:47:51+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "chore: 실제 Git 이력 기반 개발 통계 도구 추가"
+      },
+      {
+        "sha": "cf2e6eb36415a37ff6aaceedbe357b913800091d",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T10:47:51+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 완성판 실행 안내와 게임 배포 묶음 추가"
+      },
+      {
+        "sha": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T10:47:51+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "test: 96개 탈출 경로와 안내 및 기록 저장 검증"
+      },
+      {
+        "sha": "fcc948724ff701285000c82a1ed005d17d4c7754",
+        "date": "2026-12-01",
+        "authored_at": "2026-12-01T10:47:50+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 세 석판 시험과 능력 봉인 및 자유 탐험 완성"
+      },
+      {
+        "sha": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+        "date": "2026-11-28",
+        "authored_at": "2026-11-28T18:14:14+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 능력 선택을 4단계와 최종 완성 화면으로 개편"
+      },
+      {
+        "sha": "79de541fe747b361f34f5c109f44e73af0e78255",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:31+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 던전 플레이와 퍼즐 및 탈출 결과 화면 저장"
+      },
+      {
+        "sha": "c28f1b5d414b1ab9d367b87487a54aa378308198",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:23+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 던전 공략과 조작 및 초기 밸런스 수치 정리"
+      },
+      {
+        "sha": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "test: 16개 MBTI의 기본 경로 탈출과 던전 규칙 검증"
+      },
+      {
+        "sha": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 던전 탐색부터 퍼즐 탈출과 재도전까지 구현"
+      },
+      {
+        "sha": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:21+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 가시 함정과 봉인된 문 및 석판 리소스 추가"
+      },
+      {
+        "sha": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:07:00+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 능력 설명창 NPC 및 개선된 맵 미리보기 추가"
+      },
+      {
+        "sha": "a03b22e404871b16602b7b2c62c8d1f3bdb8b604",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:07:00+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: NPC와 지형 리소스 설명 및 생성 프롬프트 기록"
+      },
+      {
+        "sha": "056648f1d611b81bade729a3c934168befbeda7a",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:07:00+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 벽 옆면과 바닥 그림자로 던전 입체감 개선"
+      },
+      {
+        "sha": "814973bf536ec9458c16fe7ab5061e93ba6358eb",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:06:59+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 바닥과 벽을 구분하는 던전 지형 아틀라스 추가"
+      },
+      {
+        "sha": "d073bf3b845d33827f375d54a292aed81cdda491",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:06:59+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 안내자 전용 NPC 이미지와 게임 표시 적용"
+      },
+      {
+        "sha": "c7b23bc5790cb9481c94f7b3a521e3e6d87d0451",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T18:06:59+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 능력 선택 화면에 마우스오버 상세 설명창 추가"
+      },
+      {
+        "sha": "d40dd861190798caec58a94dd3acab5559e802e4",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:14:04+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "fix: 능력 선택 화면 제목을 능력 선택으로 변경"
+      },
+      {
+        "sha": "c43ec5e5c9aed72b71da1dd5660912a2cf045c3e",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:11+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 실행 방법과 구현 범위 및 리소스 출처 정리"
+      },
+      {
+        "sha": "9d6d23cb1b634dfc3e9ab4094fd0cfe68eac6f6a",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:11+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 능력 선택과 이동 충돌 및 능력 시연 화면 기록"
+      },
+      {
+        "sha": "306147d3b8e0f2cd43862abdb980ef3ab2208f37",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:11+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 로고 타이틀 조작 안내 화면 캡처 저장"
+      },
+      {
+        "sha": "90fd6be5ae3faf2b25c1ac982e50de2c0f668139",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:10+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "test: 16개 유형과 충돌 및 연습 능력 검증 추가"
+      },
+      {
+        "sha": "32e5f2bb157b33731edad3f067dd3b760f0b860a",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:10+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 능력 선택 UI와 게임 루프 및 전체화면 전환 연결"
+      },
+      {
+        "sha": "a92f2cee00e753dfe6ce136867ed8c08804f7c7c",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:10+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 던전 타이틀 메뉴와 조작 안내 화면 구현"
+      },
+      {
+        "sha": "f8cf40a6b946e3bf099e624c8d627b2197a43555",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:09+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 전용 게임 로고의 페이드와 타이틀 자동 전환 구현"
+      },
+      {
+        "sha": "53ebc92e92c38afa1be48bbe65f9f41ff7aa8b2f",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:09+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 능력 선택용 보라색 석판과 금색 장식 UI 추가"
+      },
+      {
+        "sha": "24fbb516a78d4e96e561d96ec72a6d8ad4ff5082",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:09+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "style: 능력 이름 각인 표현용 나눔명조 ExtraBold 추가"
+      },
+      {
+        "sha": "7a950978680161a90468e11e314fe529ce8937db",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:08+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "style: 능력 지표용 장식형 Cinzel 폰트 추가"
+      },
+      {
+        "sha": "9bacd173e6f5d8e0cff7f45534c222c0a024d0a7",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:08+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 미스터리 문양과 금속 질감의 게임명 로고 추가"
+      },
+      {
+        "sha": "85eecb675ee3e71e9afe3dad5cac009703929c56",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:08+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 청록색 포털이 있는 던전 타이틀 배경 제작"
+      },
+      {
+        "sha": "58d40e0ef10d46cf47b18464d7c5fddc59345f4b",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:08+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "style: 영문 타이틀용 Cinzel 폰트와 라이선스 추가"
+      },
+      {
+        "sha": "de031b8fd083e384fe089df040871e6d33f9ad67",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:07+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "style: 한글 메뉴와 본문용 나눔명조 및 라이선스 추가"
+      },
+      {
+        "sha": "1d2d630da5aa68defe8fce1c5ded62c8a7337a31",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:07+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "chore: 개별 스프라이트와 아틀라스 좌표 매핑 기록"
+      },
+      {
+        "sha": "d5ad7bde2123542688b3b8f4194c6425f7266439",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:07+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 주인공 좌우 이동용 대기 걷기 충돌 프레임 추가"
+      },
+      {
+        "sha": "aba987daf9dab5ede7fffa781bb670d8f85fc4db",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:06+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 주인공 위 방향 대기 걷기 충돌 프레임 추가"
+      },
+      {
+        "sha": "beca89ebc194a03d13ecfa300182e086940b0995",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:06+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 주인공 아래 방향 대기 걷기 충돌 프레임 추가"
+      },
+      {
+        "sha": "fbcaa77d22637380f24c54840684d02f14ed4e92",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:06+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 열쇠와 탈출 포털 PNG 추가"
+      },
+      {
+        "sha": "2931eb6da8152813b0c3961e21187bc3b50ca6ab",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:05+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 던전 바닥과 벽 타일 PNG 분리"
+      },
+      {
+        "sha": "f8e76571efc25ae3ae9459a9a945c70ec68b43d4",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:05+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 던전 타일과 주인공 애니메이션 아틀라스 추가"
+      },
+      {
+        "sha": "037c4504db493f38539516a1f17c126e035f2f2a",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:05+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "build: pico2d 실행 의존성 정의"
+      },
+      {
+        "sha": "c8334eba3e24ca9182cca4487223e30bdb939bf6",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:05+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 이동 충돌과 능력 쿨타임 및 던전 상호작용 구현"
+      },
+      {
+        "sha": "6dc6e9edb478042f90149064e0e8eb23a24e17a5",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:04+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: MBTI 지표별 8개 능력과 시연 수치 정의"
+      },
+      {
+        "sha": "7865a01693149f4bd94b88c872217bd19a0d20dd",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:04+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 성격의 시험장 고정 맵과 객체 위치 데이터 구성"
+      },
+      {
+        "sha": "7d0c8d61a929d22a4c96c4687a898058b5429234",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:04+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "chore: gameframe 화면 전환 참고 예제 추가"
+      },
+      {
+        "sha": "bdf96c09d46bfb60c31255d6bdcbfc62b615b898",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:04+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 2차 프로젝트 발표 가이드 추가"
+      },
+      {
+        "sha": "8c26470d338d15a4c8adf47097c61c75c3e5288b",
+        "date": "2026-11-17",
+        "authored_at": "2026-11-17T15:04:03+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "chore: 로컬 빌드 의존성과 검증 임시 파일 제외"
+      },
+      {
+        "sha": "bc4f9112bd94a9e4544f10b77f475fbf165b238d",
+        "date": "2026-11-03",
+        "authored_at": "2026-11-03T11:53:13+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: add MBTIDUNGEON presentation and PRD"
+      }
+    ],
+    "requested_daily": [
+      {
+        "date": "2026-11-23",
+        "commits": 5
+      },
+      {
+        "date": "2026-11-24",
+        "commits": 0
+      },
+      {
+        "date": "2026-11-25",
+        "commits": 0
+      },
+      {
+        "date": "2026-11-26",
+        "commits": 0
+      },
+      {
+        "date": "2026-11-27",
+        "commits": 0
+      },
+      {
+        "date": "2026-11-28",
+        "commits": 1
+      },
+      {
+        "date": "2026-11-29",
+        "commits": 0
+      }
+    ],
+    "requested_commits": [
+      {
+        "sha": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+        "date": "2026-11-28",
+        "authored_at": "2026-11-28T18:14:14+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 능력 선택을 4단계와 최종 완성 화면으로 개편"
+      },
+      {
+        "sha": "79de541fe747b361f34f5c109f44e73af0e78255",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:31+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 던전 플레이와 퍼즐 및 탈출 결과 화면 저장"
+      },
+      {
+        "sha": "c28f1b5d414b1ab9d367b87487a54aa378308198",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:23+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "docs: 던전 공략과 조작 및 초기 밸런스 수치 정리"
+      },
+      {
+        "sha": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "test: 16개 MBTI의 기본 경로 탈출과 던전 규칙 검증"
+      },
+      {
+        "sha": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:22+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "feat: 던전 탐색부터 퍼즐 탈출과 재도전까지 구현"
+      },
+      {
+        "sha": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+        "date": "2026-11-23",
+        "authored_at": "2026-11-23T14:13:21+09:00",
+        "author": "tjdbsdn0115",
+        "subject": "art: 가시 함정과 봉인된 문 및 석판 리소스 추가"
+      }
+    ]
   },
   "start_date": "2026-11-03",
   "last_commit_date": "2026-12-01",
   "development_days": 29,
   "commit_span_days": 29,
-  "total_commits": 78,
+  "total_commits": 80,
   "active_days": 3,
   "daily": [
     {
@@ -389,7 +856,7 @@
     },
     {
       "date": "2026-12-01",
-      "commits": 42
+      "commits": 44
     }
   ],
   "working_tree_dirty": true,
@@ -397,470 +864,562 @@
   "source_note": "교수님 원본 audit.py가 제공되지 않아 작성한 로컬 집계 도구. 실제 Git 이력만 사용.",
   "commits": [
     {
+      "sha": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:31:15+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "통계: 원본의 11월 23일과 28일 기록을 별도 표시"
+    },
+    {
+      "sha": "3c5a59caaebeb630d29b43559d0d1d8572f0c13d",
+      "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:24:22+09:00",
+      "author": "tjdbsdn0115",
+      "subject": "문서: 한국어 커밋 목록과 세분화 이력 보고서 저장"
+    },
+    {
       "sha": "528a7db18028eda11b2fc951ebf79fcd20cbfd2a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:23:12+09:00",
       "author": "tjdbsdn0115",
       "subject": "도구: 세분화 이력과 최근 50개 한국어 커밋을 통계에 표시"
     },
     {
       "sha": "150889c7a41227187a64ac95f16cf61770d53439",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:28+09:00",
       "author": "tjdbsdn0115",
       "subject": "수정: 시연 영상 자동 재생과 최신 통계 및 안내 화면 반영"
     },
     {
       "sha": "9d7c8c3f936146a59d9319a5a0ce8c1c2afd3cf6",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:28+09:00",
       "author": "tjdbsdn0115",
       "subject": "발표: 제출 체크리스트와 실제 통계 및 검증 자료 묶음 저장"
     },
     {
       "sha": "0a5ff3db98ee13a6b4b85b3e2cbdbb38924072cb",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:28+09:00",
       "author": "tjdbsdn0115",
       "subject": "시연: 핵심 능력과 석판 및 최종 탈출 영상과 PDF 저장"
     },
     {
       "sha": "4cbb48f3c8ebee84f71c8d47fdbb9b8beaa9b80a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:28+09:00",
       "author": "tjdbsdn0115",
       "subject": "발표: 구십 초 대본과 화면 전환 시간표 작성"
     },
     {
       "sha": "dfacaf896946fa10decb5a39b8cec2247ce192d5",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:27+09:00",
       "author": "tjdbsdn0115",
       "subject": "발표: 게임 소개와 통계 및 시연을 담은 발표 슬라이드 저장"
     },
     {
       "sha": "fe470ef42c469138ce82380cb85a372d1e73bfcf",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:27+09:00",
       "author": "tjdbsdn0115",
       "subject": "도구: 실제 Git 이력을 집계하는 개발 통계 생성기 추가"
     },
     {
       "sha": "4e037934ea4603372e4e02b2ce2ffbdd69e599b3",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:27+09:00",
       "author": "tjdbsdn0115",
       "subject": "배포: 완성판 게임 압축 파일과 무결성 해시 저장"
     },
     {
       "sha": "ca28e21e09266ab28abaf49a30fce577dafffba1",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:26+09:00",
       "author": "tjdbsdn0115",
       "subject": "문서: 오 주차 완성 범위와 실행 및 검증 방법 정리"
     },
     {
       "sha": "80955dba5deb2e19bea807968e68bea3086fb68b",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:26+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 자유 탐험과 안내서 및 기록 저장 동작 확인"
     },
     {
       "sha": "e7dab6ad28adf05a6a5c6392dae7a2e66920efce",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:26+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 봉인 도전의 모든 유형과 세 시험 탈출 경로 확인"
     },
     {
       "sha": "4b0583f97aec4a74df808db6a798f47ea123438b",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:26+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 네 단계 선택과 최종 완성 화면 입력 확인"
     },
     {
       "sha": "6aeea9183a13b54dcb5fbcc31f9961914fc36ea5",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:25+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 실제 실행 진입과 화면 전환 이벤트 확인"
     },
     {
       "sha": "5f2e1f2356c8ede376dd2349d462401d7a34b78e",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:25+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 중앙 메시지와 탐험 시간 정지 동작 확인"
     },
     {
       "sha": "339059e92a924383d2d9bfc3978365ba403ddf9a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:25+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 세 석판 시험의 출제와 정답 및 단서 점검"
     },
     {
       "sha": "e4fdf42c8acb780f7c3b85e9c9ea980a6ed84ee1",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:25+09:00",
       "author": "tjdbsdn0115",
       "subject": "배포: 게임 묶음 생성과 로컬 기록 제외 규칙 추가"
     },
     {
       "sha": "ab2afde5f2380efb451e0b5f4ffdf2274f4dd09c",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:24+09:00",
       "author": "tjdbsdn0115",
       "subject": "실행: 설치와 게임 시작 및 완성판 조작 안내 추가"
     },
     {
       "sha": "d60edbcb61b4365aec8e6edb57f29dcf78202083",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:24+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 안내서와 알림 및 퍼즐을 실제 게임 루프에 통합"
     },
     {
       "sha": "3d756e66a927c195fb9005519a37d28f552df27f",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:24+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 타이틀에 탐험 안내와 기록 열람 메뉴 연결"
     },
     {
       "sha": "678a019fc270508caa6168c98fa6529693a2f033",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:24+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 능력 설명과 최종 선택 및 탐험 방식 전환 개선"
     },
     {
       "sha": "ef2776fed9e92f114cf92d63bd6cdb0e70aedd29",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:23+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 탐험 방식별 기록 비교와 재도전 결과 표시"
     },
     {
       "sha": "14c3c20db4fbbac32da55ee72a3754b444aa3d56",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:23+09:00",
       "author": "tjdbsdn0115",
       "subject": "퍼즐: 세 시험의 조작과 능력 단서 및 재시도 표시"
     },
     {
       "sha": "68bf6268b9542eced1d62f02f1dad913e19a73ef",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:23+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 능력 안내서와 기록 비교 및 일시 정지 메뉴 구현"
     },
     {
       "sha": "2cf85da78315c754a4d9331b6b2e27197189beac",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:23+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 탐험 기록의 유효성 확인과 파일 저장 구현"
     },
     {
       "sha": "c59f05b8387374f2e12f684861ed4bfba6b143eb",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:22+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 중앙 알림과 읽는 동안의 탐험 일시 정지 구현"
     },
     {
       "sha": "39181b50a231b2707e890ef2b417dba0506a58d7",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:22+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 네 능력 봉인과 자유 탐험 및 퍼즐 보상 적용"
     },
     {
       "sha": "d0ae5471ccf8a455f983734abbd05dab68d9dcc7",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:22+09:00",
       "author": "tjdbsdn0115",
       "subject": "밸런스: 능력 효과와 함정 및 봉인 도전 규칙 조정"
     },
     {
       "sha": "338006282078a03b89846ff384642e9de315808a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:22+09:00",
       "author": "tjdbsdn0115",
       "subject": "퍼즐: 문양 추론과 룬 연결 및 순서 기억 시험 구현"
     },
     {
       "sha": "2b69bffd87b892fb77bfefa76c269211644ab8d3",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:21+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 능력 선택 완성과 이전 단계 이동 및 입력 검증"
     },
     {
       "sha": "ecb9ff5438bb573430635376c9942dbf488b094a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:21+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 네 지표를 차례로 고르는 능력 선택 단계 구성"
     },
     {
       "sha": "373d8593259f0f25b6c36f90a99b6764f206dc10",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:21+09:00",
       "author": "tjdbsdn0115",
       "subject": "자료: 던전 탐색과 석판 및 최종 탈출 화면 저장"
     },
     {
       "sha": "2b97b5e90ba2758ebea4a7153b71fa839341d57b",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:21+09:00",
       "author": "tjdbsdn0115",
       "subject": "문서: 던전 조작법과 퍼즐 공략 및 초기 밸런스 설명"
     },
     {
       "sha": "4517a64cba9e5eb086a6cb65df53ed66d97520ed",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:20+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 이동 충돌과 기본 능력 점검 결과 저장"
     },
     {
       "sha": "c2f2a1af7ec70e4b7f1cbd5a792a3dd995e628ed",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:20+09:00",
       "author": "tjdbsdn0115",
       "subject": "검증: 열여섯 유형의 기본 경로 탈출 자동 확인"
     },
     {
       "sha": "d725406a24337a42727aff9090d6be367f8cb2de",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:20+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 타이틀에서 던전 플레이 시작 연결"
     },
     {
       "sha": "884c77dad8c4a6150e7420bc165542935c322597",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:20+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 탈출 성공과 실패 및 재도전 화면 구현"
     },
     {
       "sha": "2433658fdb6d2f2d999968cadb9022b87d18d523",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:20+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 봉인 석판 퍼즐의 입력과 해제 처리"
     },
     {
       "sha": "99854e15418b892dcde92be12212564858c019c2",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:19+09:00",
       "author": "tjdbsdn0115",
       "subject": "화면: 던전 탐색과 능력 상태 및 상호작용 표시"
     },
     {
       "sha": "7026cd5f1f9dfa0a467b26ddcfebe7c9f0b13b6a",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:19+09:00",
       "author": "tjdbsdn0115",
       "subject": "기능: 이동 충돌과 함정 및 열쇠 탈출 규칙 구현"
     },
     {
       "sha": "1163b19e97021208f174aadc310dd5e52932d899",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:19+09:00",
       "author": "tjdbsdn0115",
       "subject": "데이터: 던전 배치와 초기 능력 효과 규칙 설정"
     },
     {
       "sha": "d9e1ef0859eb175223399bb150fa4356ce52644c",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:19+09:00",
       "author": "tjdbsdn0115",
       "subject": "문서: 던전 소품의 용도와 리소스 목록 정리"
     },
     {
       "sha": "1e3bd3d07a5e17af1151aa3e4b73332c774dd017",
       "date": "2026-12-01",
+      "authored_at": "2026-12-01T16:15:18+09:00",
       "author": "tjdbsdn0115",
       "subject": "리소스: 가시 함정과 봉인 문 및 석판 이미지 추가"
     },
     {
       "sha": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:07:00+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: 능력 설명창 NPC 및 개선된 맵 미리보기 추가"
     },
     {
       "sha": "a03b22e404871b16602b7b2c62c8d1f3bdb8b604",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:07:00+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: NPC와 지형 리소스 설명 및 생성 프롬프트 기록"
     },
     {
       "sha": "056648f1d611b81bade729a3c934168befbeda7a",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:07:00+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 벽 옆면과 바닥 그림자로 던전 입체감 개선"
     },
     {
       "sha": "814973bf536ec9458c16fe7ab5061e93ba6358eb",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:06:59+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 바닥과 벽을 구분하는 던전 지형 아틀라스 추가"
     },
     {
       "sha": "d073bf3b845d33827f375d54a292aed81cdda491",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:06:59+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 안내자 전용 NPC 이미지와 게임 표시 적용"
     },
     {
       "sha": "c7b23bc5790cb9481c94f7b3a521e3e6d87d0451",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T18:06:59+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 능력 선택 화면에 마우스오버 상세 설명창 추가"
     },
     {
       "sha": "d40dd861190798caec58a94dd3acab5559e802e4",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:14:04+09:00",
       "author": "tjdbsdn0115",
       "subject": "fix: 능력 선택 화면 제목을 능력 선택으로 변경"
     },
     {
       "sha": "c43ec5e5c9aed72b71da1dd5660912a2cf045c3e",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:11+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: 실행 방법과 구현 범위 및 리소스 출처 정리"
     },
     {
       "sha": "9d6d23cb1b634dfc3e9ab4094fd0cfe68eac6f6a",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:11+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: 능력 선택과 이동 충돌 및 능력 시연 화면 기록"
     },
     {
       "sha": "306147d3b8e0f2cd43862abdb980ef3ab2208f37",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:11+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: 로고 타이틀 조작 안내 화면 캡처 저장"
     },
     {
       "sha": "90fd6be5ae3faf2b25c1ac982e50de2c0f668139",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:10+09:00",
       "author": "tjdbsdn0115",
       "subject": "test: 16개 유형과 충돌 및 연습 능력 검증 추가"
     },
     {
       "sha": "32e5f2bb157b33731edad3f067dd3b760f0b860a",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:10+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 능력 선택 UI와 게임 루프 및 전체화면 전환 연결"
     },
     {
       "sha": "a92f2cee00e753dfe6ce136867ed8c08804f7c7c",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:10+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 던전 타이틀 메뉴와 조작 안내 화면 구현"
     },
     {
       "sha": "f8cf40a6b946e3bf099e624c8d627b2197a43555",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:09+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 전용 게임 로고의 페이드와 타이틀 자동 전환 구현"
     },
     {
       "sha": "53ebc92e92c38afa1be48bbe65f9f41ff7aa8b2f",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:09+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 능력 선택용 보라색 석판과 금색 장식 UI 추가"
     },
     {
       "sha": "24fbb516a78d4e96e561d96ec72a6d8ad4ff5082",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:09+09:00",
       "author": "tjdbsdn0115",
       "subject": "style: 능력 이름 각인 표현용 나눔명조 ExtraBold 추가"
     },
     {
       "sha": "7a950978680161a90468e11e314fe529ce8937db",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:08+09:00",
       "author": "tjdbsdn0115",
       "subject": "style: 능력 지표용 장식형 Cinzel 폰트 추가"
     },
     {
       "sha": "9bacd173e6f5d8e0cff7f45534c222c0a024d0a7",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:08+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 미스터리 문양과 금속 질감의 게임명 로고 추가"
     },
     {
       "sha": "85eecb675ee3e71e9afe3dad5cac009703929c56",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:08+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 청록색 포털이 있는 던전 타이틀 배경 제작"
     },
     {
       "sha": "58d40e0ef10d46cf47b18464d7c5fddc59345f4b",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:08+09:00",
       "author": "tjdbsdn0115",
       "subject": "style: 영문 타이틀용 Cinzel 폰트와 라이선스 추가"
     },
     {
       "sha": "de031b8fd083e384fe089df040871e6d33f9ad67",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:07+09:00",
       "author": "tjdbsdn0115",
       "subject": "style: 한글 메뉴와 본문용 나눔명조 및 라이선스 추가"
     },
     {
       "sha": "1d2d630da5aa68defe8fce1c5ded62c8a7337a31",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:07+09:00",
       "author": "tjdbsdn0115",
       "subject": "chore: 개별 스프라이트와 아틀라스 좌표 매핑 기록"
     },
     {
       "sha": "d5ad7bde2123542688b3b8f4194c6425f7266439",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:07+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 주인공 좌우 이동용 대기 걷기 충돌 프레임 추가"
     },
     {
       "sha": "aba987daf9dab5ede7fffa781bb670d8f85fc4db",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:06+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 주인공 위 방향 대기 걷기 충돌 프레임 추가"
     },
     {
       "sha": "beca89ebc194a03d13ecfa300182e086940b0995",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:06+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 주인공 아래 방향 대기 걷기 충돌 프레임 추가"
     },
     {
       "sha": "fbcaa77d22637380f24c54840684d02f14ed4e92",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:06+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 열쇠와 탈출 포털 PNG 추가"
     },
     {
       "sha": "2931eb6da8152813b0c3961e21187bc3b50ca6ab",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:05+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 던전 바닥과 벽 타일 PNG 분리"
     },
     {
       "sha": "f8e76571efc25ae3ae9459a9a945c70ec68b43d4",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:05+09:00",
       "author": "tjdbsdn0115",
       "subject": "art: 던전 타일과 주인공 애니메이션 아틀라스 추가"
     },
     {
       "sha": "037c4504db493f38539516a1f17c126e035f2f2a",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:05+09:00",
       "author": "tjdbsdn0115",
       "subject": "build: pico2d 실행 의존성 정의"
     },
     {
       "sha": "c8334eba3e24ca9182cca4487223e30bdb939bf6",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:05+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 이동 충돌과 능력 쿨타임 및 던전 상호작용 구현"
     },
     {
       "sha": "6dc6e9edb478042f90149064e0e8eb23a24e17a5",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:04+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: MBTI 지표별 8개 능력과 시연 수치 정의"
     },
     {
       "sha": "7865a01693149f4bd94b88c872217bd19a0d20dd",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:04+09:00",
       "author": "tjdbsdn0115",
       "subject": "feat: 성격의 시험장 고정 맵과 객체 위치 데이터 구성"
     },
     {
       "sha": "7d0c8d61a929d22a4c96c4687a898058b5429234",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:04+09:00",
       "author": "tjdbsdn0115",
       "subject": "chore: gameframe 화면 전환 참고 예제 추가"
     },
     {
       "sha": "bdf96c09d46bfb60c31255d6bdcbfc62b615b898",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:04+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: 2차 프로젝트 발표 가이드 추가"
     },
     {
       "sha": "8c26470d338d15a4c8adf47097c61c75c3e5288b",
       "date": "2026-11-17",
+      "authored_at": "2026-11-17T15:04:03+09:00",
       "author": "tjdbsdn0115",
       "subject": "chore: 로컬 빌드 의존성과 검증 임시 파일 제외"
     },
     {
       "sha": "bc4f9112bd94a9e4544f10b77f475fbf165b238d",
       "date": "2026-11-03",
+      "authored_at": "2026-11-03T11:53:13+09:00",
       "author": "tjdbsdn0115",
       "subject": "docs: add MBTIDUNGEON presentation and PRD"
     }

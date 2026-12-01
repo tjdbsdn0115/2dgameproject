@@ -32,8 +32,8 @@
     "puzzle_title": "룬을 잇는 길",
     "puzzle_mistakes": 0
   },
-  "git_snapshot_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
-  "git_snapshot_commits": 47,
+  "git_snapshot_head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
+  "git_snapshot_commits": 80,
   "development_days": 29,
   "historical_dates_modified": false,
   "presentation_save_commit_excluded_from_snapshot": false,
@@ -52,10 +52,10 @@
   ],
   "demo_show_file": "04_시연바로재생.ppsx",
   "history_reorganization": {
-    "snapshot_head": "528a7db18028eda11b2fc951ebf79fcd20cbfd2a",
-    "snapshot_total_commits": 78,
-    "snapshot_post_nov17_commits": 42,
-    "final_post_nov17_commits_including_report_save": 43,
+    "snapshot_head": "df8ed3363dd20d595b6ec316e6ffc1c930dbb2f4",
+    "snapshot_total_commits": 80,
+    "snapshot_post_nov17_commits": 44,
+    "final_post_nov17_commits_including_report_save": 45,
     "base_history_commits_unchanged": 36,
     "source_change_commits": 41,
     "game_code_matches_preserved_target_tree": true,
@@ -64,5 +64,17 @@
     "backup_branch": "backup/before-history-split-20261201-161511",
     "working_files_backup": "backup/working-files-before-history-split-20261201-161511",
     "presentation_statistics_remain_creation_time_snapshot": true
-  }
+  },
+  "original_history_dates": {
+    "2026-11-23": 5,
+    "2026-11-27": 0,
+    "2026-11-28": 1,
+    "2026-11-29": 0
+  },
+  "original_history_total": 47,
+  "original_history_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+  "ppt_page2_original_dates_verified": true,
+  "ppt_demo_slide_xml_unchanged": true,
+  "post_base_commits_snapshot": 44,
+  "post_base_commits_including_presentation_save": 45
 }
