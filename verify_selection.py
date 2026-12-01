@@ -15,7 +15,7 @@ def verify():
     p.open_canvas(1280, 800)
     p.hide_lattice()
     try:
-        view = View(p)
+        view = View(p, records_path=False)
         for letters in itertools.product(*PAIRS):
             view.change_mode('selection')
             assert view.selected == [None]*4 and view.selection.step == 0
