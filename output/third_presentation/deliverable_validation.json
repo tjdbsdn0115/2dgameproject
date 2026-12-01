@@ -1,0 +1,46 @@
+{
+  "presentation_pages": 3,
+  "script_pages": 3,
+  "video_seconds": 55,
+  "video_size": "1920x1080",
+  "video_audio": false,
+  "video_sha256": "df6c5c3e7e8cd7553bc8c7d360b69e284c39ccd679b2b114aa00c0ecd33532ee",
+  "pdf_embedded_mp4_verified": true,
+  "pdf_page3_relative_video_link_verified": true,
+  "ppt_native_video_verified": true,
+  "video_full_decode_passed": true,
+  "game_result": {
+    "mbti": "ESTJ",
+    "cleared": true,
+    "time": 19.550000000000054,
+    "hits": 0,
+    "damage": 0,
+    "ability_uses": {
+      "E": 1,
+      "S": 1,
+      "T": 1,
+      "J": 1
+    },
+    "attuned": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "puzzle_kind": "path",
+    "expedition": "trial",
+    "puzzle_title": "룬을 잇는 길",
+    "puzzle_mistakes": 0
+  },
+  "git_snapshot_head": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+  "git_snapshot_commits": 46,
+  "development_days": 29,
+  "historical_dates_modified": false,
+  "presentation_save_commit_excluded_from_snapshot": true,
+  "pending": [
+    "GitHub push",
+    "90-second spoken presentation recording",
+    "YouTube upload",
+    "e-class submission"
+  ]
+}

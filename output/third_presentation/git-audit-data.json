@@ -1,0 +1,411 @@
+{
+  "as_of": "2026-12-01",
+  "branch": "main",
+  "head": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+  "remote": "https://github.com/tjdbsdn0115/2dgameproject.git",
+  "start_date": "2026-11-03",
+  "last_commit_date": "2026-12-01",
+  "development_days": 29,
+  "commit_span_days": 29,
+  "total_commits": 46,
+  "active_days": 5,
+  "daily": [
+    {
+      "date": "2026-11-03",
+      "commits": 1
+    },
+    {
+      "date": "2026-11-04",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-05",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-06",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-07",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-08",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-09",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-10",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-11",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-12",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-13",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-14",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-15",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-16",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-17",
+      "commits": 35
+    },
+    {
+      "date": "2026-11-18",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-19",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-20",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-21",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-22",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-23",
+      "commits": 5
+    },
+    {
+      "date": "2026-11-24",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-25",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-26",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-27",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-28",
+      "commits": 1
+    },
+    {
+      "date": "2026-11-29",
+      "commits": 0
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 4
+    }
+  ],
+  "working_tree_dirty": true,
+  "definition": "HEAD에서 도달 가능한 커밋, 작성일을 한국 시간으로 변환. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.",
+  "source_note": "교수님 원본 audit.py가 제공되지 않아 작성한 로컬 집계 도구. 실제 Git 이력만 사용.",
+  "commits": [
+    {
+      "sha": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+      "date": "2026-12-01",
+      "author": "tjdbsdn0115",
+      "subject": "chore: 실제 Git 이력 기반 개발 통계 도구 추가"
+    },
+    {
+      "sha": "cf2e6eb36415a37ff6aaceedbe357b913800091d",
+      "date": "2026-12-01",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 완성판 실행 안내와 게임 배포 묶음 추가"
+    },
+    {
+      "sha": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "date": "2026-12-01",
+      "author": "tjdbsdn0115",
+      "subject": "test: 96개 탈출 경로와 안내 및 기록 저장 검증"
+    },
+    {
+      "sha": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "date": "2026-12-01",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 세 석판 시험과 능력 봉인 및 자유 탐험 완성"
+    },
+    {
+      "sha": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+      "date": "2026-11-28",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 능력 선택을 4단계와 최종 완성 화면으로 개편"
+    },
+    {
+      "sha": "79de541fe747b361f34f5c109f44e73af0e78255",
+      "date": "2026-11-23",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 던전 플레이와 퍼즐 및 탈출 결과 화면 저장"
+    },
+    {
+      "sha": "c28f1b5d414b1ab9d367b87487a54aa378308198",
+      "date": "2026-11-23",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 던전 공략과 조작 및 초기 밸런스 수치 정리"
+    },
+    {
+      "sha": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+      "date": "2026-11-23",
+      "author": "tjdbsdn0115",
+      "subject": "test: 16개 MBTI의 기본 경로 탈출과 던전 규칙 검증"
+    },
+    {
+      "sha": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "date": "2026-11-23",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 던전 탐색부터 퍼즐 탈출과 재도전까지 구현"
+    },
+    {
+      "sha": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+      "date": "2026-11-23",
+      "author": "tjdbsdn0115",
+      "subject": "art: 가시 함정과 봉인된 문 및 석판 리소스 추가"
+    },
+    {
+      "sha": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 능력 설명창 NPC 및 개선된 맵 미리보기 추가"
+    },
+    {
+      "sha": "a03b22e404871b16602b7b2c62c8d1f3bdb8b604",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: NPC와 지형 리소스 설명 및 생성 프롬프트 기록"
+    },
+    {
+      "sha": "056648f1d611b81bade729a3c934168befbeda7a",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 벽 옆면과 바닥 그림자로 던전 입체감 개선"
+    },
+    {
+      "sha": "814973bf536ec9458c16fe7ab5061e93ba6358eb",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 바닥과 벽을 구분하는 던전 지형 아틀라스 추가"
+    },
+    {
+      "sha": "d073bf3b845d33827f375d54a292aed81cdda491",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 안내자 전용 NPC 이미지와 게임 표시 적용"
+    },
+    {
+      "sha": "c7b23bc5790cb9481c94f7b3a521e3e6d87d0451",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 능력 선택 화면에 마우스오버 상세 설명창 추가"
+    },
+    {
+      "sha": "d40dd861190798caec58a94dd3acab5559e802e4",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "fix: 능력 선택 화면 제목을 능력 선택으로 변경"
+    },
+    {
+      "sha": "c43ec5e5c9aed72b71da1dd5660912a2cf045c3e",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 실행 방법과 구현 범위 및 리소스 출처 정리"
+    },
+    {
+      "sha": "9d6d23cb1b634dfc3e9ab4094fd0cfe68eac6f6a",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 능력 선택과 이동 충돌 및 능력 시연 화면 기록"
+    },
+    {
+      "sha": "306147d3b8e0f2cd43862abdb980ef3ab2208f37",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 로고 타이틀 조작 안내 화면 캡처 저장"
+    },
+    {
+      "sha": "90fd6be5ae3faf2b25c1ac982e50de2c0f668139",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "test: 16개 유형과 충돌 및 연습 능력 검증 추가"
+    },
+    {
+      "sha": "32e5f2bb157b33731edad3f067dd3b760f0b860a",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 능력 선택 UI와 게임 루프 및 전체화면 전환 연결"
+    },
+    {
+      "sha": "a92f2cee00e753dfe6ce136867ed8c08804f7c7c",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 던전 타이틀 메뉴와 조작 안내 화면 구현"
+    },
+    {
+      "sha": "f8cf40a6b946e3bf099e624c8d627b2197a43555",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 전용 게임 로고의 페이드와 타이틀 자동 전환 구현"
+    },
+    {
+      "sha": "53ebc92e92c38afa1be48bbe65f9f41ff7aa8b2f",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 능력 선택용 보라색 석판과 금색 장식 UI 추가"
+    },
+    {
+      "sha": "24fbb516a78d4e96e561d96ec72a6d8ad4ff5082",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "style: 능력 이름 각인 표현용 나눔명조 ExtraBold 추가"
+    },
+    {
+      "sha": "7a950978680161a90468e11e314fe529ce8937db",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "style: 능력 지표용 장식형 Cinzel 폰트 추가"
+    },
+    {
+      "sha": "9bacd173e6f5d8e0cff7f45534c222c0a024d0a7",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 미스터리 문양과 금속 질감의 게임명 로고 추가"
+    },
+    {
+      "sha": "85eecb675ee3e71e9afe3dad5cac009703929c56",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 청록색 포털이 있는 던전 타이틀 배경 제작"
+    },
+    {
+      "sha": "58d40e0ef10d46cf47b18464d7c5fddc59345f4b",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "style: 영문 타이틀용 Cinzel 폰트와 라이선스 추가"
+    },
+    {
+      "sha": "de031b8fd083e384fe089df040871e6d33f9ad67",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "style: 한글 메뉴와 본문용 나눔명조 및 라이선스 추가"
+    },
+    {
+      "sha": "1d2d630da5aa68defe8fce1c5ded62c8a7337a31",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "chore: 개별 스프라이트와 아틀라스 좌표 매핑 기록"
+    },
+    {
+      "sha": "d5ad7bde2123542688b3b8f4194c6425f7266439",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 주인공 좌우 이동용 대기 걷기 충돌 프레임 추가"
+    },
+    {
+      "sha": "aba987daf9dab5ede7fffa781bb670d8f85fc4db",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 주인공 위 방향 대기 걷기 충돌 프레임 추가"
+    },
+    {
+      "sha": "beca89ebc194a03d13ecfa300182e086940b0995",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 주인공 아래 방향 대기 걷기 충돌 프레임 추가"
+    },
+    {
+      "sha": "fbcaa77d22637380f24c54840684d02f14ed4e92",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 열쇠와 탈출 포털 PNG 추가"
+    },
+    {
+      "sha": "2931eb6da8152813b0c3961e21187bc3b50ca6ab",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 던전 바닥과 벽 타일 PNG 분리"
+    },
+    {
+      "sha": "f8e76571efc25ae3ae9459a9a945c70ec68b43d4",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "art: 던전 타일과 주인공 애니메이션 아틀라스 추가"
+    },
+    {
+      "sha": "037c4504db493f38539516a1f17c126e035f2f2a",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "build: pico2d 실행 의존성 정의"
+    },
+    {
+      "sha": "c8334eba3e24ca9182cca4487223e30bdb939bf6",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 이동 충돌과 능력 쿨타임 및 던전 상호작용 구현"
+    },
+    {
+      "sha": "6dc6e9edb478042f90149064e0e8eb23a24e17a5",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: MBTI 지표별 8개 능력과 시연 수치 정의"
+    },
+    {
+      "sha": "7865a01693149f4bd94b88c872217bd19a0d20dd",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "feat: 성격의 시험장 고정 맵과 객체 위치 데이터 구성"
+    },
+    {
+      "sha": "7d0c8d61a929d22a4c96c4687a898058b5429234",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "chore: gameframe 화면 전환 참고 예제 추가"
+    },
+    {
+      "sha": "bdf96c09d46bfb60c31255d6bdcbfc62b615b898",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 2차 프로젝트 발표 가이드 추가"
+    },
+    {
+      "sha": "8c26470d338d15a4c8adf47097c61c75c3e5288b",
+      "date": "2026-11-17",
+      "author": "tjdbsdn0115",
+      "subject": "chore: 로컬 빌드 의존성과 검증 임시 파일 제외"
+    },
+    {
+      "sha": "bc4f9112bd94a9e4544f10b77f475fbf165b238d",
+      "date": "2026-11-03",
+      "author": "tjdbsdn0115",
+      "subject": "docs: add MBTIDUNGEON presentation and PRD"
+    }
+  ]
+}
