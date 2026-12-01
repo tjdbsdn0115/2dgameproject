@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-01",
   "branch": "main",
-  "head": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+  "head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
   "remote": "https://github.com/tjdbsdn0115/2dgameproject.git",
   "start_date": "2026-11-03",
   "last_commit_date": "2026-12-01",
   "development_days": 29,
   "commit_span_days": 29,
-  "total_commits": 46,
+  "total_commits": 47,
   "active_days": 5,
   "daily": [
     {
@@ -124,13 +124,19 @@
     },
     {
       "date": "2026-12-01",
-      "commits": 4
+      "commits": 5
     }
   ],
   "working_tree_dirty": true,
   "definition": "HEAD에서 도달 가능한 커밋, 작성일을 한국 시간으로 변환. 기간은 최초 커밋부터 보고서 기준일까지 양 끝날을 포함.",
   "source_note": "교수님 원본 audit.py가 제공되지 않아 작성한 로컬 집계 도구. 실제 Git 이력만 사용.",
   "commits": [
+    {
+      "sha": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "date": "2026-12-01",
+      "author": "tjdbsdn0115",
+      "subject": "docs: 핵심 시연과 실제 Git 통계를 담은 최종 발표본 저장"
+    },
     {
       "sha": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
       "date": "2026-12-01",

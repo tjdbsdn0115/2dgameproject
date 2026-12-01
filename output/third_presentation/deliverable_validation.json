@@ -32,15 +32,23 @@
     "puzzle_title": "룬을 잇는 길",
     "puzzle_mistakes": 0
   },
-  "git_snapshot_head": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
-  "git_snapshot_commits": 46,
+  "git_snapshot_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+  "git_snapshot_commits": 47,
   "development_days": 29,
   "historical_dates_modified": false,
-  "presentation_save_commit_excluded_from_snapshot": true,
+  "presentation_save_commit_excluded_from_snapshot": false,
   "pending": [
     "GitHub push",
     "90-second spoken presentation recording",
     "YouTube upload",
     "e-class submission"
-  ]
+  ],
+  "slide2_audit_report_screenshot_verified": true,
+  "slide2_audit_report_visible_commits": 30,
+  "native_powerpoint_automatic_playback_verified": true,
+  "native_playback_positions_ms": [
+    4528,
+    7571
+  ],
+  "demo_show_file": "04_시연바로재생.ppsx"
 }

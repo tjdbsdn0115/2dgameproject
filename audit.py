@@ -15,6 +15,7 @@ import webbrowser
 
 ROOT = Path(__file__).resolve().parent
 KST = timezone(timedelta(hours=9))
+COMMIT_DISPLAY_LIMIT = 30
 
 
 def git(*args):
@@ -76,7 +77,9 @@ def render(data):
     cards = [('개발 시작일', data['start_date']), ('개발 기간', f"{data['development_days']}일"),
              ('총 커밋', str(data['total_commits'])), ('최근 커밋일', data['last_commit_date'])]
     metrics = ''.join(f'<section><span>{label}</span><strong>{value}</strong></section>' for label, value in cards)
-    rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in data['commits'])
+    displayed_commits = data['commits'][:COMMIT_DISPLAY_LIMIT]
+    rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in displayed_commits)
+    commit_heading = f'커밋 목록 (최근 {len(displayed_commits)}개 / 전체 {data["total_commits"]}개)'
     return f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MBTI DUNGEON · Git 개발 통계</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#eef2f6;color:#152637;font:17px/1.6 "Malgun Gothic",sans-serif}}main{{max-width:1200px;margin:35px auto;padding:24px}}
@@ -85,7 +88,7 @@ article{{background:white;padding:28px;margin-top:24px}}h2{{font-size:24px;margi
 </style><main><header><h1>MBTI DUNGEON · Git 개발 통계</h1><p>2023184019 서윤우 · 3차 발표 · 보고서 기준 {data['as_of']} (한국 시간)</p></header>
 <div class="metrics">{metrics}</div><article><h2>일별 커밋</h2>{svg_chart(data)}<p class="note">집계: {esc(data['branch'])} / HEAD {data['head'][:7]} · 활동한 날짜 {data['active_days']}일<br>{esc(data['definition'])}<br>미커밋 변경은 위 통계에 포함하지 않습니다. 보고서 기준일 이후의 기록도 추가하지 않았습니다.</p></article>
 <article><h2>저장소와 집계 근거</h2><p>{esc(data['remote'])}</p><p class="note">{esc(data['source_note'])}<br>재생성: <code>python audit.py</code> · git-audit-report.html 생성 후 브라우저에서 열기</p></article>
-<article><h2>커밋 목록</h2><table><thead><tr><th>작성일</th><th>커밋</th><th>제목</th></tr></thead><tbody>{rows}</tbody></table></article></main></html>'''
+<article><h2>{commit_heading}</h2><table><thead><tr><th>작성일</th><th>커밋</th><th>제목</th></tr></thead><tbody>{rows}</tbody></table></article></main></html>'''
 
 
 def main():

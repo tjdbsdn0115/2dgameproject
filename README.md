@@ -154,10 +154,10 @@ python verify_entrypoint.py
 | [PRD.md](./PRD.md) | PPT를 설명하고 기능, 개발 범위, 완료 기준을 정리한 제품 요구사항 문서 |
 | [2차 발표 PPT](./output/MBTI_Dungeon_2차발표_2주차.pptx) | 가이드에 맞춘 게임 설명과 계획 대비 진행 상황 2장 |
 | [3차 발표 PPT](./output/third_presentation/01_MBTI_Dungeon_3차발표_서윤우.pptx) | 게임 소개·실제 Git 통계·55초 시연 영상 3장, 영상 직접 내장 |
-| [3차 발표 PDF](./output/third_presentation/02_발표자료.pdf) | 3페이지에 핵심 플레이·최종 결과와 MP4 링크·첨부 파일 제공 |
+| [3차 발표 PDF](./output/third_presentation/02_발표자료.pdf) | 2페이지에 audit.py 보고서 화면 캡처, 3페이지에 핵심 플레이·최종 결과와 MP4 링크·첨부 파일 제공 |
 | [55초 게임 시연](./output/third_presentation/03_gameplay_demo_55s.mp4) | 실제 게임 자동 입력, 구간별 영상 속도 조정, 최종 탈출 결과 포함 |
 | [3차 발표 90초 대본](./output/third_presentation/05_90초_발표대본.pdf) | 낭독문·화면 전환 시각·예상 질문·제출 확인 사항 |
-| [Git 통계 HTML](./git-audit-report.html) | HEAD 44f7b48 기준 46커밋, 2026-12-01 기준 29일. 발표자료 저장 커밋 직전 스냅샷 |
+| [Git 통계 HTML](./git-audit-report.html) | 실제 Git 이력 전체 통계를 집계하고 최근 30개 커밋을 표시합니다. `python audit.py`로 갱신합니다. |
 | [90초 발표 대본](./output/90초_발표대본.md) | 발표와 게임 시연 순서 |
 | [이동·충돌 애니메이션](./output/movement_collision.gif) | 실제 렌더링한 연습 맵 시연 |
 
