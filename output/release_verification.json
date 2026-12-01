@@ -1,0 +1,1120 @@
+{
+  "scope": "5주차 완성 검증: 자유 탐험 기본 경로와 안내·중지·저장·재도전",
+  "explore_runs_without_abilities": [
+    {
+      "mbti": "ESTJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESTP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFJ",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFP",
+      "cleared": true,
+      "time": 16.370000000000267,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "order",
+      "expedition": "explore",
+      "puzzle_title": "문양의 서약",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESTJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESTP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFJ",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFP",
+      "cleared": true,
+      "time": 16.360000000000266,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "path",
+      "expedition": "explore",
+      "puzzle_title": "룬을 잇는 길",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESTJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESTP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ESFP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENTP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ENFP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "E": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISTP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "ISFP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "S": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INTP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "T": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFJ",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "J": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    },
+    {
+      "mbti": "INFP",
+      "cleared": true,
+      "time": 23.569999999999805,
+      "hits": 0,
+      "damage": 0,
+      "ability_uses": {
+        "I": 0,
+        "N": 0,
+        "F": 0,
+        "P": 0
+      },
+      "attuned": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "puzzle_kind": "memory",
+      "expedition": "explore",
+      "puzzle_title": "메아리의 기억",
+      "puzzle_mistakes": 0
+    }
+  ],
+  "trial_report": "output/gameplay_verification.json",
+  "passed": [
+    "자유 탐험 3퍼즐 × 16유형 무능력·무피해 탈출",
+    "안내서·일시정지 시간 보존",
+    "기억 재생 중 안내서·중지와 복귀",
+    "기록 파일 재로딩·잘못된 파일·쓰기 실패",
+    "결과 중복 저장 방지·같은 방식 재도전 상태 초기화"
+  ],
+  "limits": [
+    "자동 조작과 소프트웨어 렌더러 검증이며 다양한 실제 PC와 사람의 플레이 평가는 별도"
+  ]
+}
