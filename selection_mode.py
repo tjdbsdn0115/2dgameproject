@@ -1,5 +1,6 @@
 """Four consecutive MBTI choices followed by a loadout confirmation screen."""
 from game_model import ABILITIES, PAIRS
+from player_guide import MODE_LABELS, HOW_TO
 
 
 class SelectionMode:
@@ -46,7 +47,9 @@ class SelectionMode:
         elif self.input_delay > 0:
             return True
         elif self.step == 4:
-            if key in (p.SDLK_RETURN, p.SDLK_SPACE):
+            if key == p.SDLK_TAB:
+                view.expedition = 'explore' if view.expedition == 'trial' else 'trial'
+            elif key in (p.SDLK_RETURN, p.SDLK_SPACE):
                 view.start()
         elif key in (p.SDLK_LEFT, p.SDLK_RIGHT, p.SDLK_UP, p.SDLK_DOWN):
             self.focus = 1-self.focus
@@ -81,6 +84,8 @@ class SelectionMode:
         elif self.step == 4:
             if 938 <= x <= 1210 and 655 <= y <= 724:
                 view.start()
+            elif 365 <= x <= 900 and 655 <= y <= 724:
+                view.expedition = 'explore' if view.expedition == 'trial' else 'trial'
         else:
             self.hover(view, x, y)
             if view.hovered_ability:
@@ -110,8 +115,10 @@ class SelectionMode:
                 view.center_text(f'능력 {index+1}번', x+136, 500, 18, (123, 213, 206))
                 for line_index, line in enumerate(view.wrap_text(ABILITIES[letter]['description'], 250, 18)):
                     view.center_text(line, x+136, 536+line_index*25, 18)
-            view.center_text('능력을 확인한 뒤 던전에 입장하세요. 마우스를 올리면 자세한 설명을 볼 수 있습니다.',
+            view.center_text('봉인 도전: 네 능력 활용 필수  /  자유 탐험: 직접 풀거나 능력으로 도움받기',
                              640, 606, 18)
+            view.stone_panel(365, 655, 535, 69)
+            view.center_text(f'탐험 방식: {MODE_LABELS[view.expedition]}  ·  Tab 전환', 632, 677, 21)
             view.stone_panel(938, 655, 272, 69, True)
             view.center_text('던전 입장  Enter', 1074, 675, 24, (239, 218, 172), font='engraved')
         else:
@@ -121,12 +128,13 @@ class SelectionMode:
                 view.center_text(f'{option+1}번 또는 {letter} 키로 선택', x+136, 462, 18, (123, 213, 206))
                 for line_index, line in enumerate(view.wrap_text(ABILITIES[letter]['condition'], 275, 18)):
                     view.center_text(line, x+136, 507+line_index*25, 18)
-            view.center_text('한 가지 능력을 선택하면 다음 선택 화면으로 넘어갑니다.', 640, 585, 21)
+                for line_index, line in enumerate(view.wrap_text(HOW_TO[letter], 310, 16)):
+                    view.center_text(line, x+136, 553+line_index*21, 16, (203, 212, 225))
             view.center_text(''.join(letter or '·' for letter in view.selected), 640, 629,
                              30, (239, 214, 160), font='display')
         view.stone_panel(64, 690, 272, 60)
         view.center_text('타이틀로  Esc' if self.step == 0 else '이전 선택  Esc', 200, 708, 18)
-        view.center_text('← → 선택 · Enter 확정 · 마우스 클릭 · F11 전체화면', 650, 751, 16, (158, 170, 197))
+        view.center_text('← → 선택 · Enter 확정 · 마우스 클릭 · F1 능력 안내 · F11 전체화면', 650, 751, 16, (158, 170, 197))
         if view.hovered_ability:
             view.draw_ability_tooltip()
         fade = max(0, 1-view.selection_elapsed/0.18)
