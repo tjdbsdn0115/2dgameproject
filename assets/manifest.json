@@ -1,4 +1,9 @@
 {
+  "dungeon_props": {
+    "file": "dungeon_props.png",
+    "columns": 2,
+    "rows": 2
+  },
   "dungeon_terrain": {
     "file": "dungeon_terrain.png",
     "columns": 2,
