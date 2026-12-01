@@ -76,5 +76,13 @@
   "ppt_page2_original_dates_verified": true,
   "ppt_demo_slide_xml_unchanged": true,
   "post_base_commits_snapshot": 44,
-  "post_base_commits_including_presentation_save": 45
+  "post_base_commits_including_presentation_save": 45,
+  "audit_report_image": {
+    "file": "audit-report-slide.png",
+    "size": "1920x1080",
+    "method": "Document rendering from saved audit.py JSON; report cards, charts and original commit table",
+    "sha256": "65d5ba8b7caa33898a916204f74747cbbf5d01bae787800bb43fc35cd3b81803",
+    "embedded_in_slide_2": true,
+    "intro_and_demo_slide_xml_preserved": true
+  }
 }

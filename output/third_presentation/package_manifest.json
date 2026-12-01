@@ -1,23 +1,23 @@
 {
   "00_README.txt": {
-    "bytes": 1595,
-    "sha256": "cd08bf4c50616d4f43444b228bf2c7b8b56db79ab5edc11cca3c73bca492fde1"
+    "bytes": 1649,
+    "sha256": "7087ad37303a83234547108caf91be04bafccb44fc1b9ac1354fc14493b8cd86"
   },
   "01_MBTI_Dungeon_3차발표_서윤우.pptx": {
-    "bytes": 8851437,
-    "sha256": "47b8082710fb713dd6ac1abbbc6ea48eac5055171ad916d997502361c0c0ff77"
+    "bytes": 8968770,
+    "sha256": "28d5e6f3595a5d778b632fb84433afed894c212a10160bbf5edef55f3a269b10"
   },
   "02_발표자료.pdf": {
-    "bytes": 12671867,
-    "sha256": "0b07edf2bb5d77c57a88a7525996fd5b6794313e1314662a2ac0777c896c0c01"
+    "bytes": 12762638,
+    "sha256": "a0f1a649183ae143552339ea39365fd9ee7001937e6a092d932d9dc6acc8e653"
   },
   "03_gameplay_demo_55s.mp4": {
     "bytes": 6038388,
     "sha256": "df6c5c3e7e8cd7553bc8c7d360b69e284c39ccd679b2b114aa00c0ecd33532ee"
   },
   "04_시연바로재생.ppsx": {
-    "bytes": 8851447,
-    "sha256": "79954bd8e9e4fc5a106811e77616e0f60809d71b2bec12c40638a74a006c7539"
+    "bytes": 8968779,
+    "sha256": "1246d0ffb085e9e4558bd102acc892a9388b1710a3b5e4671b6b549e69b6f242"
   },
   "05_90초_발표대본.pdf": {
     "bytes": 143050,
@@ -36,16 +36,16 @@
     "sha256": "0473cd786e7d2fbae8e4c24b52a22cb1ee2490dbda4dab0bf04af6dcc794f060"
   },
   "audit-report-slide.png": {
-    "bytes": 213905,
-    "sha256": "ad2081018adfc9149aa501d795d5dd7a0b79828004da82f178839227ad169f05"
+    "bytes": 120708,
+    "sha256": "65d5ba8b7caa33898a916204f74747cbbf5d01bae787800bb43fc35cd3b81803"
   },
   "audit.py": {
     "bytes": 12599,
     "sha256": "32618edf3df33e0b26eef42390f7fe9af0c857bc7315bbb4d546c957c473e5f8"
   },
   "deliverable_validation.json": {
-    "bytes": 2533,
-    "sha256": "b211a45df39d290207454ee6da8dfd3cd5fd545aa16025917af528206b8c0996"
+    "bytes": 2906,
+    "sha256": "29c435232abb4f39318ce2f53c1dd96b039ee79ef297e0bb48c2383c905d5062"
   },
   "demo_capture_evidence.json": {
     "bytes": 1568,
@@ -72,8 +72,8 @@
     "sha256": "bf1b4b5c3826e652c286e229b4012acd0731f79c8bb4bc574a38c459e3a0e7a3"
   },
   "preview_slide_2.png": {
-    "bytes": 40423,
-    "sha256": "24a58528b02863ca3cc9dcceb1ab6793f09853fdf6e8b22a8045f42adafebea0"
+    "bytes": 147212,
+    "sha256": "ff1688875cd3e8e2ba03fa8889df4e1f54cc74d39e548532686822033c9b70f4"
   },
   "preview_slide_3.png": {
     "bytes": 977157,
