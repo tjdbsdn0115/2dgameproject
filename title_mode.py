@@ -94,11 +94,11 @@ class TitleMode:
         view.center_text('네 지표를 선택하고 열쇠를 찾아 출구로 이동하세요.', 640, 227, 21)
         controls = (
             ('WASD / 방향키', '캐릭터 이동'),
-            ('Space', '대화 · 열쇠 획득 · 출구 열기'),
+            ('Space', '대화 · 퍼즐 조사 · 열쇠 · 출구'),
             ('1 · 2 · 3 · 4', '장착한 네 가지 능력 사용'),
-            ('R', 'MBTI 다시 선택'),
+            ('R / Enter', '유형 재선택 / 결과에서 재도전'),
             ('F11 / Alt+Enter', '전체화면 · 창 모드 전환'),
-            ('Esc', '선택 화면에서 타이틀 / 던전에서 종료'),
+            ('Esc', '퍼즐 닫기 / 선택·결과에서 타이틀'),
         )
         for index, (key, description) in enumerate(controls):
             y = 286 + index*46
