@@ -24,14 +24,42 @@ def git(*args):
     return subprocess.check_output(['git', '-C', str(ROOT), *args], encoding='utf-8').strip()
 
 
-def collect(as_of):
-    commits = []
-    for line in git('log', 'HEAD', '--format=%H%x1f%aI%x1f%an%x1f%s').splitlines():
+def read_commits(ref, as_of):
+    result = []
+    for line in git('log', ref, '--format=%H%x1f%aI%x1f%an%x1f%s').splitlines():
         sha, timestamp, author, subject = line.split('\x1f', 3)
         day = datetime.fromisoformat(timestamp).astimezone(KST).date()
-        if day > as_of:
-            continue
-        commits.append({'sha': sha, 'date': day.isoformat(), 'author': author, 'subject': subject})
+        if day <= as_of:
+            result.append({'sha': sha, 'date': day.isoformat(), 'authored_at': timestamp,
+                           'author': author, 'subject': subject})
+    return result
+
+
+def original_history(metadata, as_of):
+    """Keep the archived original dates separate from reconstructed commits."""
+    ref = metadata['original_head']
+    try:
+        git('cat-file', '-e', ref+'^{commit}')
+        commits = read_commits(ref, as_of)
+        source = '보관한 원본 Git 커밋 객체'
+    except subprocess.CalledProcessError:
+        export = json.loads((ROOT/'output/original_git_history.json').read_text(encoding='utf-8'))
+        if export['head'] != ref:
+            raise ValueError('원본 이력 스냅샷의 HEAD가 세분화 근거와 다릅니다.')
+        commits = [c for c in export['commits'] if date.fromisoformat(c['date']) <= as_of]
+        source = '원본 Git 객체에서 내보낸 보관 스냅샷'
+    counts = Counter(c['date'] for c in commits)
+    days = [(date(2026, 11, 23)+timedelta(days=i)).isoformat() for i in range(7)
+            if date(2026, 11, 23)+timedelta(days=i) <= as_of]
+    return {'head': ref, 'backup_branch': metadata['original_history_backup'],
+            'source': source, 'total_commits': len(commits),
+            'commits': commits,
+            'requested_daily': [{'date': d, 'commits': counts[d]} for d in days],
+            'requested_commits': [c for c in commits if c['date'] in days]}
+
+
+def collect(as_of):
+    commits = read_commits('HEAD', as_of)
     first = min(date.fromisoformat(c['date']) for c in commits)
     last = max(date.fromisoformat(c['date']) for c in commits)
     end = max(last, as_of)
@@ -43,8 +71,10 @@ def collect(as_of):
         remote = ''
     history_path = ROOT/'output/commit_history_reorganization.json'
     history = None
+    archived = None
     if history_path.exists():
         history = json.loads(history_path.read_text(encoding='utf-8'))
+        archived = original_history(history, as_of)
         segment = set(git('rev-list', f"{history['base']}..HEAD").splitlines())
         history = {key: history[key] for key in (
             'base', 'original_head', 'original_history_backup', 'working_files_backup',
@@ -54,6 +84,7 @@ def collect(as_of):
     return {'as_of': as_of.isoformat(), 'branch': git('branch', '--show-current'),
             'head': git('rev-parse', 'HEAD'), 'remote': remote,
             'generated_at': datetime.now(KST).isoformat(), 'history_reorganization': history,
+            'original_history': archived,
             'start_date': first.isoformat(), 'last_commit_date': last.isoformat(),
             'development_days': (as_of-first).days+1, 'commit_span_days': (last-first).days+1,
             'total_commits': len(commits),
@@ -94,6 +125,20 @@ def render(data, limit=COMMIT_DISPLAY_LIMIT):
     rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in displayed_commits)
     commit_heading = f'커밋 목록 (최근 {len(displayed_commits)}개 / 전체 {data["total_commits"]}개)'
     history_section = ''
+    original_section = ''
+    archived = data.get('original_history')
+    if archived:
+        day_cards = ''.join(f'<section><span>{r["date"]}</span><strong>{r["commits"]}개</strong>'
+                            f'<span>{"원본 커밋 확인" if r["commits"] else "커밋 기록 없음"}</span></section>'
+                            for r in archived['requested_daily'])
+        original_rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>'
+                                for c in reversed(archived['requested_commits']))
+        original_section = f'''<article id="original-history"><h2>원본에서 확인한 11월 23일~29일의 커밋</h2>
+<p class="note">원본 전체 {archived['total_commits']}개 중 이 기간의 실제 커밋 {len(archived['requested_commits'])}개입니다. 아래 날짜는 세분화 전 Git 작성일(KST)이며 현재 HEAD의 새 커밋 날짜와 합산하지 않습니다.</p>
+<div class="original-days">{day_cards}</div>
+<table><thead><tr><th>원본 작성일</th><th>원본 커밋</th><th>확인한 변경 내용</th></tr></thead><tbody>{original_rows}</tbody></table>
+<p class="note">근거: {esc(archived['source'])} · 원본 HEAD <code>{archived['head'][:7]}</code> · <code>{esc(archived['backup_branch'])}</code><br>
+11월 27일과 29일에 실제 커밋이 없으면 0개로 표시합니다. 원본 내보내기: output/original_git_history.json</p></article>'''
     history = data.get('history_reorganization')
     if history:
         history_rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in reversed(history['commits']))
@@ -105,10 +150,11 @@ def render(data, limit=COMMIT_DISPLAY_LIMIT):
     return f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MBTI DUNGEON · Git 개발 통계</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#eef2f6;color:#152637;font:17px/1.6 "Malgun Gothic",sans-serif}}main{{max-width:1200px;margin:35px auto;padding:24px}}
+.original-days{{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0}}.original-days section{{background:#eef7f7;padding:14px}}.original-days strong{{font-size:26px}}.original-days span{{font-size:14px}}
 h1{{font-size:34px;margin:0}}header p{{color:#556779}}.metrics{{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:28px 0}}section{{background:white;padding:22px;border-top:4px solid #167e85}}section span{{display:block;color:#556779}}strong{{font-size:32px;display:block}}
 article{{background:white;padding:28px;margin-top:24px}}h2{{font-size:24px;margin:0 0 14px}}svg{{width:100%;font:15px "Malgun Gothic",sans-serif}}.note{{font-size:15px;color:#526576}}table{{width:100%;border-collapse:collapse}}th,td{{padding:10px;border-bottom:1px solid #dde4eb;text-align:left}}td:first-child{{white-space:nowrap}}code{{font-size:15px}}@media(max-width:750px){{.metrics{{grid-template-columns:1fr 1fr}}}}@media print{{body{{background:white}}main{{margin:0}}}}
 </style><main><header><h1>MBTI DUNGEON · Git 개발 통계</h1><p>2023184019 서윤우 · 3차 발표 · 보고서 기준 {data['as_of']} (한국 시간)</p></header>
-<div class="metrics">{metrics}</div><article><h2>일별 커밋</h2>{svg_chart(data)}<p class="note">집계: {esc(data['branch'])} / HEAD {data['head'][:7]} · 활동한 날짜 {data['active_days']}일<br>{esc(data['definition'])}<br>미커밋 변경은 위 통계에 포함하지 않습니다. 보고서 기준일 이후의 기록도 추가하지 않았습니다.</p></article>
+<div class="metrics">{metrics}</div>{original_section}<article><h2>현재 HEAD의 일별 커밋</h2>{svg_chart(data)}<p class="note">집계: {esc(data['branch'])} / HEAD {data['head'][:7]} · 활동한 날짜 {data['active_days']}일<br>{esc(data['definition'])}<br>미커밋 변경은 위 통계에 포함하지 않습니다. 보고서 기준일 이후의 기록도 추가하지 않았습니다.</p></article>
 <article><h2>저장소와 집계 근거</h2><p>{esc(data['remote'])}</p><p class="note">{esc(data['source_note'])}<br>재생성: <code>python audit.py</code> · git-audit-report.html 생성 후 브라우저에서 열기</p></article>
 <article><h2>{commit_heading}</h2><table><thead><tr><th>작성일</th><th>커밋</th><th>제목</th></tr></thead><tbody>{rows}</tbody></table></article>
 {history_section}<p class="note">이 HTML은 HEAD {data['head'][:7]}의 생성 시점 스냅샷입니다. 보고서 저장 뒤 추가된 커밋은 python audit.py로 다시 집계합니다.</p></main></html>'''
