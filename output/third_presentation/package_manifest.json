@@ -1,0 +1,74 @@
+{
+  "00_README.txt": {
+    "bytes": 1352,
+    "sha256": "ec8909553f5e9bfd08faf005209cd1f412c8488c1ec92724a88a309f85cb127d"
+  },
+  "01_MBTI_Dungeon_3차발표_서윤우.pptx": {
+    "bytes": 8850472,
+    "sha256": "224089da7ee1f5ecb0b7bd482ba32cb2bcedd81c67a3a7764e9e87586ccad217"
+  },
+  "02_발표자료.pdf": {
+    "bytes": 12661141,
+    "sha256": "741af22523e0ba5f31e6a869f6a15d0ff5b4598f706d67977f6a9abf36a2f9e3"
+  },
+  "03_gameplay_demo_55s.mp4": {
+    "bytes": 6038388,
+    "sha256": "df6c5c3e7e8cd7553bc8c7d360b69e284c39ccd679b2b114aa00c0ecd33532ee"
+  },
+  "05_90초_발표대본.pdf": {
+    "bytes": 146422,
+    "sha256": "1152cdf5c7b1f8766e26a54fa21c62069f1afd1e4fae76221909e678ce5730b8"
+  },
+  "06_90초_발표대본.txt": {
+    "bytes": 2534,
+    "sha256": "d1da61f381e427623a38c0cd540821eea3ea28c38d7d0fc73d910260bfd63f60"
+  },
+  "07_제출체크리스트.txt": {
+    "bytes": 1665,
+    "sha256": "6b80a6633ee896d88aa13554683d0b6fc1fd18e8626bdf99fb280fdf18091303"
+  },
+  "08_이번작업_실제커밋로그.txt": {
+    "bytes": 640,
+    "sha256": "7388e86c1894969c4a934fd6bcd69ccf0e7b7dec368b66d141d40245c3bfd2a4"
+  },
+  "audit.py": {
+    "bytes": 6928,
+    "sha256": "4028b4536cfea1f6f0ccad28fc2e26a32fb12f40e38122299f4034020d1a2ede"
+  },
+  "deliverable_validation.json": {
+    "bytes": 1176,
+    "sha256": "ff4f44674acb6409fe1ab9fcba258b1c3aa10c7d9c4cfef8d41e638a5297cf4b"
+  },
+  "demo_capture_evidence.json": {
+    "bytes": 1568,
+    "sha256": "48d441edd2dc1c41cea1707fb6a759645340bd3e5a91d2eff34ed8048240eacf"
+  },
+  "gameplay_verification.json": {
+    "bytes": 24340,
+    "sha256": "834069a6383599017e3fcaeff24eb2be9879b38d0ff608093cc490435d8af1f8"
+  },
+  "git-audit-data.json": {
+    "bytes": 12532,
+    "sha256": "e58b851dee4b51ba6906ae7d0d00e23d89058cae785fa731bbddaa503cec3b80"
+  },
+  "git-audit-report.html": {
+    "bytes": 13164,
+    "sha256": "c91b50bb783d76607fa616fa3f4bbf95486b86d8f6608cf4abc18ad0019b55f8"
+  },
+  "preview_slide_1.png": {
+    "bytes": 841286,
+    "sha256": "bf1b4b5c3826e652c286e229b4012acd0731f79c8bb4bc574a38c459e3a0e7a3"
+  },
+  "preview_slide_2.png": {
+    "bytes": 31757,
+    "sha256": "130af4c1e62ef08a8eb7693214da3154f68f1808a1019d2b6e7ee6f8cfeccd48"
+  },
+  "preview_slide_3.png": {
+    "bytes": 976210,
+    "sha256": "ea804e7aca12c02d6b2a597b0de388c7ec070fa40394c84fd2a0ed0a9d95971b"
+  },
+  "release_verification.json": {
+    "bytes": 23019,
+    "sha256": "dbde7e11cafc14fc4d6ccb733ab4c99398c541b82e896f6d586fa2c8130d34ad"
+  }
+}
