@@ -13,9 +13,11 @@ from pathlib import Path
 import subprocess
 import webbrowser
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(subprocess.check_output(
+    ['git', '-C', str(Path(__file__).resolve().parent), 'rev-parse', '--show-toplevel'],
+    encoding='utf-8').strip())
 KST = timezone(timedelta(hours=9))
-COMMIT_DISPLAY_LIMIT = 30
+COMMIT_DISPLAY_LIMIT = 50
 
 
 def git(*args):
@@ -39,8 +41,19 @@ def collect(as_of):
         remote = git('remote', 'get-url', 'origin')
     except subprocess.CalledProcessError:
         remote = ''
+    history_path = ROOT/'output/commit_history_reorganization.json'
+    history = None
+    if history_path.exists():
+        history = json.loads(history_path.read_text(encoding='utf-8'))
+        segment = set(git('rev-list', f"{history['base']}..HEAD").splitlines())
+        history = {key: history[key] for key in (
+            'base', 'original_head', 'original_history_backup', 'working_files_backup',
+            'reconstructed_at', 'historical_dates_fabricated', 'source_changes_reconstructed')}
+        history['commits'] = [c for c in commits if c['sha'] in segment]
+        history['count'] = len(history['commits'])
     return {'as_of': as_of.isoformat(), 'branch': git('branch', '--show-current'),
             'head': git('rev-parse', 'HEAD'), 'remote': remote,
+            'generated_at': datetime.now(KST).isoformat(), 'history_reorganization': history,
             'start_date': first.isoformat(), 'last_commit_date': last.isoformat(),
             'development_days': (as_of-first).days+1, 'commit_span_days': (last-first).days+1,
             'total_commits': len(commits),
@@ -72,14 +85,23 @@ def svg_chart(data):
     return ''.join(pieces)
 
 
-def render(data):
+def render(data, limit=COMMIT_DISPLAY_LIMIT):
     esc = html.escape
     cards = [('개발 시작일', data['start_date']), ('개발 기간', f"{data['development_days']}일"),
              ('총 커밋', str(data['total_commits'])), ('최근 커밋일', data['last_commit_date'])]
     metrics = ''.join(f'<section><span>{label}</span><strong>{value}</strong></section>' for label, value in cards)
-    displayed_commits = data['commits'][:COMMIT_DISPLAY_LIMIT]
+    displayed_commits = data['commits'][:limit]
     rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in displayed_commits)
     commit_heading = f'커밋 목록 (최근 {len(displayed_commits)}개 / 전체 {data["total_commits"]}개)'
+    history_section = ''
+    history = data.get('history_reorganization')
+    if history:
+        history_rows = ''.join(f'<tr><td>{c["date"]}</td><td><code>{c["sha"][:7]}</code></td><td>{esc(c["subject"])}</td></tr>' for c in reversed(history['commits']))
+        history_section = f'''<article><h2>11월 17일 이후 변경 내용의 세분화 이력 · {history['count']}개</h2>
+<p class="note">기존 변경을 기능·화면·검증·배포 단위로 나눴습니다. 새 커밋의 날짜는 실제 재구성 시점입니다. 원본 작성일과 참조는 커밋 본문에 보관했습니다.<br>
+원래 이력 백업: <code>{esc(history['original_history_backup'])}</code><br>
+작업 파일 백업: <code>{esc(history['working_files_backup'])}</code></p>
+<table><thead><tr><th>작성일</th><th>커밋</th><th>한국어 제목 · 적용 순서</th></tr></thead><tbody>{history_rows}</tbody></table></article>'''
     return f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MBTI DUNGEON · Git 개발 통계</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#eef2f6;color:#152637;font:17px/1.6 "Malgun Gothic",sans-serif}}main{{max-width:1200px;margin:35px auto;padding:24px}}
@@ -88,17 +110,22 @@ article{{background:white;padding:28px;margin-top:24px}}h2{{font-size:24px;margi
 </style><main><header><h1>MBTI DUNGEON · Git 개발 통계</h1><p>2023184019 서윤우 · 3차 발표 · 보고서 기준 {data['as_of']} (한국 시간)</p></header>
 <div class="metrics">{metrics}</div><article><h2>일별 커밋</h2>{svg_chart(data)}<p class="note">집계: {esc(data['branch'])} / HEAD {data['head'][:7]} · 활동한 날짜 {data['active_days']}일<br>{esc(data['definition'])}<br>미커밋 변경은 위 통계에 포함하지 않습니다. 보고서 기준일 이후의 기록도 추가하지 않았습니다.</p></article>
 <article><h2>저장소와 집계 근거</h2><p>{esc(data['remote'])}</p><p class="note">{esc(data['source_note'])}<br>재생성: <code>python audit.py</code> · git-audit-report.html 생성 후 브라우저에서 열기</p></article>
-<article><h2>{commit_heading}</h2><table><thead><tr><th>작성일</th><th>커밋</th><th>제목</th></tr></thead><tbody>{rows}</tbody></table></article></main></html>'''
+<article><h2>{commit_heading}</h2><table><thead><tr><th>작성일</th><th>커밋</th><th>제목</th></tr></thead><tbody>{rows}</tbody></table></article>
+{history_section}<p class="note">이 HTML은 HEAD {data['head'][:7]}의 생성 시점 스냅샷입니다. 보고서 저장 뒤 추가된 커밋은 python audit.py로 다시 집계합니다.</p></main></html>'''
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--no-open', action='store_true')
+    parser.add_argument('--limit', type=int, default=COMMIT_DISPLAY_LIMIT,
+                        help='최근 커밋 표시 개수 (기본 50개)')
     parser.add_argument('--as-of', type=date.fromisoformat, default=datetime.now(KST).date())
     args = parser.parse_args()
+    if args.limit < 1:
+        parser.error('--limit은 1 이상이어야 합니다.')
     data = collect(args.as_of)
     report = ROOT/'git-audit-report.html'
-    report.write_text(render(data), encoding='utf-8')
+    report.write_text(render(data, args.limit), encoding='utf-8')
     folder = ROOT/'output/third_presentation'
     folder.mkdir(parents=True, exist_ok=True)
     (folder/'git-audit-data.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')

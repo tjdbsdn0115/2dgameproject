@@ -1,0 +1,476 @@
+{
+  "base": "79ca188967906aedbc5cae5f09a28dde9f9c50e6",
+  "original_head": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+  "original_history_backup": "backup/before-history-split-20261201-161511",
+  "working_files_backup": "backup/working-files-before-history-split-20261201-161511",
+  "target_snapshot": "4602f095eeeeb4943c714bd8011793ee7a36a2dc",
+  "reconstructed_at": "2026-12-01T16:15:28.990045+09:00",
+  "historical_dates_fabricated": false,
+  "source_changes_reconstructed": 41,
+  "records": [
+    {
+      "sequence": 1,
+      "sha": "1e3bd3d07a5e17af1151aa3e4b73332c774dd017",
+      "source": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+      "subject": "리소스: 가시 함정과 봉인 문 및 석판 이미지 추가",
+      "paths": [
+        "assets/dungeon_props.png"
+      ],
+      "source_date": "2026-11-23T14:13:21+09:00"
+    },
+    {
+      "sequence": 2,
+      "sha": "d9e1ef0859eb175223399bb150fa4356ce52644c",
+      "source": "9a2b65c50a5138675fa9c87a24f9a462b2ecad6a",
+      "subject": "문서: 던전 소품의 용도와 리소스 목록 정리",
+      "paths": [
+        "assets/README.md",
+        "assets/manifest.json"
+      ],
+      "source_date": "2026-11-23T14:13:21+09:00"
+    },
+    {
+      "sequence": 3,
+      "sha": "1163b19e97021208f174aadc310dd5e52932d899",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "데이터: 던전 배치와 초기 능력 효과 규칙 설정",
+      "paths": [
+        "data/abilities.json",
+        "data/dungeon.json"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 4,
+      "sha": "7026cd5f1f9dfa0a467b26ddcfebe7c9f0b13b6a",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "기능: 이동 충돌과 함정 및 열쇠 탈출 규칙 구현",
+      "paths": [
+        "game_model.py"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 5,
+      "sha": "99854e15418b892dcde92be12212564858c019c2",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "화면: 던전 탐색과 능력 상태 및 상호작용 표시",
+      "paths": [
+        "main.py"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 6,
+      "sha": "2433658fdb6d2f2d999968cadb9022b87d18d523",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "기능: 봉인 석판 퍼즐의 입력과 해제 처리",
+      "paths": [
+        "puzzle_mode.py"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 7,
+      "sha": "884c77dad8c4a6150e7420bc165542935c322597",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "화면: 탈출 성공과 실패 및 재도전 화면 구현",
+      "paths": [
+        "result_mode.py"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 8,
+      "sha": "d725406a24337a42727aff9090d6be367f8cb2de",
+      "source": "16b9dc4a565b0230558c3148d2624c4d2c70165f",
+      "subject": "화면: 타이틀에서 던전 플레이 시작 연결",
+      "paths": [
+        "title_mode.py"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 9,
+      "sha": "c2f2a1af7ec70e4b7f1cbd5a792a3dd995e628ed",
+      "source": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+      "subject": "검증: 열여섯 유형의 기본 경로 탈출 자동 확인",
+      "paths": [
+        "verify_gameplay.py",
+        "output/gameplay_verification.json"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 10,
+      "sha": "4517a64cba9e5eb086a6cb65df53ed66d97520ed",
+      "source": "ad2e385184f6e541c037cc6488875d4e21b7f0e1",
+      "subject": "검증: 이동 충돌과 기본 능력 점검 결과 저장",
+      "paths": [
+        "verify_week2.py",
+        "output/verification.json"
+      ],
+      "source_date": "2026-11-23T14:13:22+09:00"
+    },
+    {
+      "sequence": 11,
+      "sha": "2b97b5e90ba2758ebea4a7153b71fa839341d57b",
+      "source": "c28f1b5d414b1ab9d367b87487a54aa378308198",
+      "subject": "문서: 던전 조작법과 퍼즐 공략 및 초기 밸런스 설명",
+      "paths": [
+        "README.md"
+      ],
+      "source_date": "2026-11-23T14:13:23+09:00"
+    },
+    {
+      "sequence": 12,
+      "sha": "373d8593259f0f25b6c36f90a99b6764f206dc10",
+      "source": "79de541fe747b361f34f5c109f44e73af0e78255",
+      "subject": "자료: 던전 탐색과 석판 및 최종 탈출 화면 저장",
+      "paths": [
+        "output/screens/08_playable_dungeon.png",
+        "output/screens/09_seal_puzzle.png",
+        "output/screens/10_clear_result.png"
+      ],
+      "source_date": "2026-11-23T14:13:31+09:00"
+    },
+    {
+      "sequence": 13,
+      "sha": "ecb9ff5438bb573430635376c9942dbf488b094a",
+      "source": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+      "subject": "화면: 네 지표를 차례로 고르는 능력 선택 단계 구성",
+      "paths": [
+        "selection_mode.py"
+      ],
+      "source_date": "2026-11-28T18:14:14+09:00"
+    },
+    {
+      "sequence": 14,
+      "sha": "2b69bffd87b892fb77bfefa76c269211644ab8d3",
+      "source": "21e3586e88fbe1eb74e0460f42b69a6a7ed4e985",
+      "subject": "기능: 능력 선택 완성과 이전 단계 이동 및 입력 검증",
+      "paths": [
+        "main.py",
+        "verify_selection.py",
+        "README.md"
+      ],
+      "source_date": "2026-11-28T18:14:14+09:00"
+    },
+    {
+      "sequence": 15,
+      "sha": "338006282078a03b89846ff384642e9de315808a",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "퍼즐: 문양 추론과 룬 연결 및 순서 기억 시험 구현",
+      "paths": [
+        "stone_puzzles.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 16,
+      "sha": "d0ae5471ccf8a455f983734abbd05dab68d9dcc7",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "밸런스: 능력 효과와 함정 및 봉인 도전 규칙 조정",
+      "paths": [
+        "data/abilities.json",
+        "data/dungeon.json"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 17,
+      "sha": "39181b50a231b2707e890ef2b417dba0506a58d7",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "기능: 네 능력 봉인과 자유 탐험 및 퍼즐 보상 적용",
+      "paths": [
+        "game_model.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 18,
+      "sha": "c59f05b8387374f2e12f684861ed4bfba6b143eb",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "화면: 중앙 알림과 읽는 동안의 탐험 일시 정지 구현",
+      "paths": [
+        "message_overlay.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 19,
+      "sha": "2cf85da78315c754a4d9331b6b2e27197189beac",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "기능: 탐험 기록의 유효성 확인과 파일 저장 구현",
+      "paths": [
+        "records_store.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 20,
+      "sha": "68bf6268b9542eced1d62f02f1dad913e19a73ef",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "화면: 능력 안내서와 기록 비교 및 일시 정지 메뉴 구현",
+      "paths": [
+        "player_guide.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 21,
+      "sha": "14c3c20db4fbbac32da55ee72a3754b444aa3d56",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "퍼즐: 세 시험의 조작과 능력 단서 및 재시도 표시",
+      "paths": [
+        "puzzle_mode.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 22,
+      "sha": "ef2776fed9e92f114cf92d63bd6cdb0e70aedd29",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "화면: 탐험 방식별 기록 비교와 재도전 결과 표시",
+      "paths": [
+        "result_mode.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 23,
+      "sha": "678a019fc270508caa6168c98fa6529693a2f033",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "화면: 능력 설명과 최종 선택 및 탐험 방식 전환 개선",
+      "paths": [
+        "selection_mode.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 24,
+      "sha": "3d756e66a927c195fb9005519a37d28f552df27f",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "화면: 타이틀에 탐험 안내와 기록 열람 메뉴 연결",
+      "paths": [
+        "title_mode.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 25,
+      "sha": "d60edbcb61b4365aec8e6edb57f29dcf78202083",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "기능: 안내서와 알림 및 퍼즐을 실제 게임 루프에 통합",
+      "paths": [
+        "main.py"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 26,
+      "sha": "ab2afde5f2380efb451e0b5f4ffdf2274f4dd09c",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "실행: 설치와 게임 시작 및 완성판 조작 안내 추가",
+      "paths": [
+        "README_GAME.txt",
+        "run_game.bat",
+        "install_game.bat"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 27,
+      "sha": "e4fdf42c8acb780f7c3b85e9c9ea980a6ed84ee1",
+      "source": "fcc948724ff701285000c82a1ed005d17d4c7754",
+      "subject": "배포: 게임 묶음 생성과 로컬 기록 제외 규칙 추가",
+      "paths": [
+        "build_release.py",
+        ".gitignore"
+      ],
+      "source_date": "2026-12-01T10:47:50+09:00"
+    },
+    {
+      "sequence": 28,
+      "sha": "339059e92a924383d2d9bfc3978365ba403ddf9a",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 세 석판 시험의 출제와 정답 및 단서 점검",
+      "paths": [
+        "verify_stone_puzzles.py"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 29,
+      "sha": "5f2e1f2356c8ede376dd2349d462401d7a34b78e",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 중앙 메시지와 탐험 시간 정지 동작 확인",
+      "paths": [
+        "verify_messages.py"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 30,
+      "sha": "6aeea9183a13b54dcb5fbcc31f9961914fc36ea5",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 실제 실행 진입과 화면 전환 이벤트 확인",
+      "paths": [
+        "verify_entrypoint.py"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 31,
+      "sha": "4b0583f97aec4a74df808db6a798f47ea123438b",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 네 단계 선택과 최종 완성 화면 입력 확인",
+      "paths": [
+        "verify_selection.py"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 32,
+      "sha": "e7dab6ad28adf05a6a5c6392dae7a2e66920efce",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 봉인 도전의 모든 유형과 세 시험 탈출 경로 확인",
+      "paths": [
+        "verify_gameplay.py",
+        "verify_week2.py",
+        "output/gameplay_verification.json"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 33,
+      "sha": "80955dba5deb2e19bea807968e68bea3086fb68b",
+      "source": "e4da8c5eecc86adf5b6d3aa60e0dd223f7ffa248",
+      "subject": "검증: 자유 탐험과 안내서 및 기록 저장 동작 확인",
+      "paths": [
+        "verify_release.py",
+        "output/release_verification.json"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 34,
+      "sha": "ca28e21e09266ab28abaf49a30fce577dafffba1",
+      "source": "cf2e6eb36415a37ff6aaceedbe357b913800091d",
+      "subject": "문서: 오 주차 완성 범위와 실행 및 검증 방법 정리",
+      "paths": [
+        "README.md"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 35,
+      "sha": "4e037934ea4603372e4e02b2ce2ffbdd69e599b3",
+      "source": "cf2e6eb36415a37ff6aaceedbe357b913800091d",
+      "subject": "배포: 완성판 게임 압축 파일과 무결성 해시 저장",
+      "paths": [
+        "output/MBTI_Dungeon_Complete.zip",
+        "output/MBTI_Dungeon_Complete.sha256"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 36,
+      "sha": "fe470ef42c469138ce82380cb85a372d1e73bfcf",
+      "source": "44f7b4807a1e1dfd93852d1514089f91edeb08a4",
+      "subject": "도구: 실제 Git 이력을 집계하는 개발 통계 생성기 추가",
+      "paths": [
+        "audit.py"
+      ],
+      "source_date": "2026-12-01T10:47:51+09:00"
+    },
+    {
+      "sequence": 37,
+      "sha": "dfacaf896946fa10decb5a39b8cec2247ce192d5",
+      "source": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "subject": "발표: 게임 소개와 통계 및 시연을 담은 발표 슬라이드 저장",
+      "paths": [
+        "output/third_presentation/01_MBTI_Dungeon_3차발표_서윤우.pptx",
+        "output/third_presentation/preview_slide_1.png",
+        "output/third_presentation/preview_slide_2.png",
+        "output/third_presentation/preview_slide_3.png"
+      ],
+      "source_date": "2026-12-01T10:55:44+09:00"
+    },
+    {
+      "sequence": 38,
+      "sha": "4cbb48f3c8ebee84f71c8d47fdbb9b8beaa9b80a",
+      "source": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "subject": "발표: 구십 초 대본과 화면 전환 시간표 작성",
+      "paths": [
+        "output/third_presentation/05_90초_발표대본.pdf",
+        "output/third_presentation/06_90초_발표대본.txt"
+      ],
+      "source_date": "2026-12-01T10:55:44+09:00"
+    },
+    {
+      "sequence": 39,
+      "sha": "0a5ff3db98ee13a6b4b85b3e2cbdbb38924072cb",
+      "source": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "subject": "시연: 핵심 능력과 석판 및 최종 탈출 영상과 PDF 저장",
+      "paths": [
+        "output/third_presentation/02_발표자료.pdf",
+        "output/third_presentation/03_gameplay_demo_55s.mp4",
+        "output/third_presentation/demo_capture_evidence.json"
+      ],
+      "source_date": "2026-12-01T10:55:44+09:00"
+    },
+    {
+      "sequence": 40,
+      "sha": "9d7c8c3f936146a59d9319a5a0ce8c1c2afd3cf6",
+      "source": "286e102ed63b90458c1c9ed9c4bd454433f96206",
+      "subject": "발표: 제출 체크리스트와 실제 통계 및 검증 자료 묶음 저장",
+      "paths": [
+        "README.md",
+        "git-audit-report.html",
+        "output/MBTI_Dungeon_3rd_Presentation_Package.zip",
+        "output/third_presentation/00_README.txt",
+        "output/third_presentation/07_제출체크리스트.txt",
+        "output/third_presentation/08_이번작업_실제커밋로그.txt",
+        "output/third_presentation/audit.py",
+        "output/third_presentation/deliverable_validation.json",
+        "output/third_presentation/gameplay_verification.json",
+        "output/third_presentation/git-audit-data.json",
+        "output/third_presentation/git-audit-report.html",
+        "output/third_presentation/package_manifest.json",
+        "output/third_presentation/release_verification.json"
+      ],
+      "source_date": "2026-12-01T10:55:44+09:00"
+    },
+    {
+      "sequence": 41,
+      "sha": "150889c7a41227187a64ac95f16cf61770d53439",
+      "source": "4602f095eeeeb4943c714bd8011793ee7a36a2dc",
+      "subject": "수정: 시연 영상 자동 재생과 최신 통계 및 안내 화면 반영",
+      "paths": [
+        "README.md",
+        "audit.py",
+        "git-audit-report.html",
+        "output/MBTI_Dungeon_3rd_Presentation_Package.zip",
+        "output/screens/11_ability_guide.png",
+        "output/screens/12_expedition_selection.png",
+        "output/screens/13_record_archive.png",
+        "output/screens/14_pause_menu.png",
+        "output/third_presentation/00_README.txt",
+        "output/third_presentation/01_MBTI_Dungeon_3차발표_서윤우.pptx",
+        "output/third_presentation/02_발표자료.pdf",
+        "output/third_presentation/04_시연바로재생.ppsx",
+        "output/third_presentation/audit-report-slide.png",
+        "output/third_presentation/audit.py",
+        "output/third_presentation/deliverable_validation.json",
+        "output/third_presentation/git-audit-data.json",
+        "output/third_presentation/git-audit-report.html",
+        "output/third_presentation/package_manifest.json",
+        "output/third_presentation/powerpoint_playback_validation.json",
+        "output/third_presentation/preview_slide_2.png",
+        "output/third_presentation/preview_slide_3.png"
+      ],
+      "source_date": "2026-12-01T16:15:14+09:00"
+    }
+  ]
+}

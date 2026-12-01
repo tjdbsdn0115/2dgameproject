@@ -157,7 +157,8 @@ python verify_entrypoint.py
 | [3차 발표 PDF](./output/third_presentation/02_발표자료.pdf) | 2페이지에 audit.py 보고서 화면 캡처, 3페이지에 핵심 플레이·최종 결과와 MP4 링크·첨부 파일 제공 |
 | [55초 게임 시연](./output/third_presentation/03_gameplay_demo_55s.mp4) | 실제 게임 자동 입력, 구간별 영상 속도 조정, 최종 탈출 결과 포함 |
 | [3차 발표 90초 대본](./output/third_presentation/05_90초_발표대본.pdf) | 낭독문·화면 전환 시각·예상 질문·제출 확인 사항 |
-| [Git 통계 HTML](./git-audit-report.html) | 실제 Git 이력 전체 통계를 집계하고 최근 30개 커밋을 표시합니다. `python audit.py`로 갱신합니다. |
+| [Git 통계 HTML](./git-audit-report.html) | 전체 통계·최근 50개 커밋·11월 17일 이후 변경을 세분화한 한국어 이력을 표시합니다. `python audit.py`로 갱신합니다. |
+| [커밋 세분화 근거](./output/commit_history_reorganization.json) | 원본 참조와 작성일, 세분화한 커밋 및 수정 파일, 백업 브랜치 정보 |
 | [90초 발표 대본](./output/90초_발표대본.md) | 발표와 게임 시연 순서 |
 | [이동·충돌 애니메이션](./output/movement_collision.gif) | 실제 렌더링한 연습 맵 시연 |
 
@@ -172,6 +173,10 @@ python verify_entrypoint.py
 MBTI는 실제 개인의 능력을 판단하는 기준이 아닌 게임 속 창작 설정입니다.
 
 ## 저장소 작업
+
+11월 17일까지의 이력은 유지하고, 이후의 실제 변경은 기능·화면·퍼즐·검증·배포·발표 단위로 세분화했습니다. 새 커밋은 실제 정리 시점에 기록했고 원본 참조와 작성일은 커밋 본문에 보관했습니다. 원래 이력과 작업 파일의 백업 브랜치는 `output/commit_history_reorganization.json`에서 확인합니다. 로컬 이력만 재구성했으며 GitHub 원격 이력은 별도로 반영해야 합니다.
+
+`python audit.py`를 실행하면 현재 HEAD로 보고서가 다시 생성됩니다. 저장된 HTML은 생성 시점의 스냅샷이므로 이후 보고서 저장 커밋까지 확인하려면 다시 실행합니다. 기존 발표 PPT·PDF의 통계 화면은 제작 당시의 스냅샷입니다.
 
 이 폴더는 상위 `2026-2DGP`와 별도의 Git 저장소입니다. VS Code에서 이 폴더를 직접 열거나, 소스 제어에서 `2dgameproject` 저장소를 선택해 작업합니다.
 
